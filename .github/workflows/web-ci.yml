@@ -1,0 +1,67 @@
+name: Web and Java checks
+
+on:
+  push:
+    branches: [liyichang]
+  pull_request:
+    branches: [liyichang]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Java 17 tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: outputs/sunshine-gaokao-web/backend
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+          cache-dependency-path: outputs/sunshine-gaokao-web/backend/pom.xml
+      - run: mvn --batch-mode --no-transfer-progress test
+
+  web:
+    name: Web tests and build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: outputs/sunshine-gaokao-web
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            outputs/sunshine-gaokao-web/frontend/package-lock.json
+            outputs/sunshine-gaokao-web/tests/package-lock.json
+      - name: Install frontend dependencies
+        run: npm --prefix frontend ci --no-audit --no-fund
+      - name: Test frontend and local fixtures
+        run: node --test frontend/src/*.test.mjs tests/*.test.mjs
+      - name: Build the web app
+        run: npm --prefix frontend run build
+      - name: Install browser test dependencies
+        run: npm --prefix tests ci --no-audit --no-fund
+      - name: Install Chromium
+        working-directory: outputs/sunshine-gaokao-web/tests
+        run: npx --no-install playwright install --with-deps chromium
+      - name: Verify draft recovery in Chromium
+        run: node tests/plan-draft-recovery-browser.mjs

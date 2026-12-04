@@ -1,11 +1,12 @@
 import React, {useState} from 'react';
-import report from '../../docs/rank-replay-2025.json';
 import './rank-replay.css';
 
+// A data owner may supply this aggregate report before building a release.
+const reports = import.meta.glob('../../docs/rank-replay-2025.json', {eager: true, import: 'default'});
+const report = reports['../../docs/rank-replay-2025.json'];
 const tiers = ['冲','稳','保'];
 const format = value => value.toLocaleString('zh-CN');
 const sampleKey = sample => sample.subjects + sample.rank;
-const initialSample = report.samples.find(sample => sample.selected > 0 && sample.tiers.保.pool === 0) || report.samples[0];
 
 function Screening({sample}) {
   const {screening,selected} = sample;
@@ -52,6 +53,15 @@ function Screening({sample}) {
 }
 
 export default function RankReplayReport() {
+  if (!report?.samples?.length) return <section className="panel replay-report">
+    <div className="section-head"><h2>2025 年位次回测</h2></div>
+    <p>此版本未提供回测样例。报告可用后，这里将展示历年位次筛选过程及其与 2025 年结果的对照。</p>
+  </section>;
+  return <ReportDetails/>;
+}
+
+function ReportDetails() {
+  const initialSample = report.samples.find(sample => sample.selected > 0 && sample.tiers.保.pool === 0) || report.samples[0];
   const [selectedKey,setSelectedKey]=useState(sampleKey(initialSample));
   const current=report.samples.find(sample=>sampleKey(sample)===selectedKey);
   return <section className="panel replay-report">

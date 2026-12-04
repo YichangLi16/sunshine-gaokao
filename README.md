@@ -14,10 +14,14 @@
 
 ## 获取代码
 
-登录有访问权限的 GitHub 账号后，可以在 `liyichang` 分支下载 ZIP，也可以克隆仓库。
+仓库已公开。组员可以直接[下载 `liyichang` 分支的源码 ZIP](https://github.com/YichangLi16/sunshine-gaokao/archive/refs/heads/liyichang.zip)，也可以克隆仓库。
 
 ```shell
 git clone --branch liyichang https://github.com/YichangLi16/sunshine-gaokao.git
 ```
 
 在新电脑上运行时，先按各子项目说明准备 Java、MySQL、Node.js 或 Android SDK。数据库连接、AI 服务密钥及原始招生资料由运行者单独配置。Web 和 Android 两个目录请保持并列，方便本地启动脚本定位服务。
+
+## Web 志愿草稿恢复
+
+在“我的方案”中调整名称、志愿顺序或锁定方式后，刷新同一标签页，再打开原方案，可以选择“恢复草稿”。保存后才产生新的服务器版本。另一台设备已经保存新版时，可以对照两份顺序，下载本地副本，再决定是否丢弃。见[草稿使用与验证说明](outputs/sunshine-gaokao-web/docs/Web草稿恢复.md)。
