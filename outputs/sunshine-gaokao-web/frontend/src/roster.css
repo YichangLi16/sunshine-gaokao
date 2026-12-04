@@ -1,0 +1,38 @@
+.draft-roster {margin-top: 20px;}
+.roster-tools {position: sticky; top: var(--site-header-height); z-index: 3; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; padding: 12px 0; background: rgba(255,255,255,.96); border-bottom: 1px solid #b9c8be;}
+.roster-heading,.roster-actions {display: flex; align-items: center; gap: 10px;}
+.roster-heading h3 {margin: 0; font-size: 18px; color: #193f34;}
+.roster-heading span,.roster-count {font-size: 13px; color: #52675b;}
+.roster-actions button,.roster-tiers button {min-height: 37px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; border-radius: 18px; border: 1px solid #c5d1c8; padding: 6px 13px; background: white; color: #214d40; font: inherit; font-size: 13px; cursor: pointer;}
+.roster-actions button:hover,.roster-tiers button:hover {background: #e9efe9;}
+.roster-actions .roster-save,.roster-tiers button[aria-pressed=true] {color:white;background:#234c41;}
+.draft-roster .product-plan-row {scroll-margin-block: calc(var(--site-header-height) + 65px) 24px; gap: clamp(8px,1.5vw,22px); border-color: #dce4db;}
+.draft-roster .product-plan-row:focus {outline: 2px solid #3f796a; outline-offset: 2px; border-radius: 8px;}
+.draft-roster .product-plan-row > b {display:grid;place-items:center;min-width:34px;height:34px;padding:2px 4px;border-radius:9px;background:#edf1e9;color:#385748;font-size:14px;font-variant-numeric:tabular-nums;}
+.draft-roster .product-plan-row h3 {font-size: 18px; color:#1c3730;}
+.draft-roster .product-plan-row .reference-label {color: #53675f;}
+.draft-roster .plan-lock-setting label {background:#eef2ed;color:#485f52;}
+.draft-roster .plan-lock-setting label[data-locked=true] {color:#174c3e;background:#d8e9dd;}
+.roster-finder {display:grid;gap:12px;}
+.roster-search {display:flex;align-items:center;gap:9px;border:1px solid #b4c5ba;background:#f6f8f4;border-radius:12px;padding:0 12px;color:#456052;}
+.roster-search input {flex:1;min-width:0;border:0;background:transparent;padding:12px 0;font:inherit;color:#183c30;}
+.roster-search:focus-within {outline:2px solid #396a59;outline-offset:1px;}
+.roster-search input:focus-visible {outline:none;}
+.roster-tiers {display:flex;flex-wrap:wrap;gap:6px;}
+.roster-count {margin:0;}
+.roster-results {display:grid;}
+.roster-results button {display:grid;grid-template-columns:38px minmax(0,1fr) 20px;align-items:center;gap:10px;width:100%;padding:12px 6px;border:0;border-top:1px solid #dde5dd;border-radius:0;background:white;color:#203d31;text-align:left;font:inherit;cursor:pointer;}
+.roster-results button:hover {background:#f1f5ed;}
+.roster-result-number {font-size:14px;font-variant-numeric:tabular-nums;color:#4a6659;text-align:center;}
+.roster-results strong,.roster-results small {display:block;overflow-wrap:anywhere;}
+.roster-results small {color:#53675b;margin-top:4px;font-size:13px;}
+@media(max-width:620px){
+  .roster-tools {gap:4px;padding-block:7px;}
+  .roster-heading {gap:5px;}.roster-heading h3 {font-size:15px;}
+  .roster-actions {gap:3px;}.roster-actions button {padding:4px 8px;min-height:34px;gap:3px;}
+  .draft-roster .product-plan-row {display:grid;grid-template-columns:30px auto auto 1fr;align-items:start;gap:8px;}
+  .draft-roster .product-plan-row > b {min-width:28px;height:28px;}
+  .draft-roster .product-plan-row > div {grid-column:2/-1;}
+  .draft-roster .product-plan-row > .round-button:first-of-type {grid-column:2;}
+  .draft-roster .product-plan-row > button {justify-self:start;margin:0;}
+}

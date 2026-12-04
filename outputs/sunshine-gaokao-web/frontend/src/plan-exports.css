@@ -1,0 +1,84 @@
+.plan-history-trigger{margin-top:1rem}
+.plan-toolbar .plan-toolbar-actions{flex-wrap:wrap;align-items:center}
+.modal:has(.checklist-sheet){background:#fff}
+.checklist-versions{margin:0 0 14px}
+.checklist-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:0 0 18px}
+.checklist-json{padding:8px 2px;margin-inline-start:auto;color:#355765;text-underline-offset:4px;font-size:13px}
+.checklist-actions .button{min-height:39px;white-space:nowrap}
+.checklist-actions [aria-disabled=true]{opacity:.62}
+.checklist-print-option{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#374e58;cursor:pointer}
+.checklist-print-option input{width:16px;height:16px;accent-color:#235860;margin:0}
+.checklist-print-summary{display:none}
+.checklist-unsaved,.checklist-error{font-size:14px;line-height:1.6;padding:9px 12px;border-inline-start:3px solid #89623b;background:#faf5ec;color:#633f19;margin:0 0 14px}
+.checklist-sheet{color:#20313a;border:1px solid #d4dddf;border-radius:10px;overflow:hidden;background:white;font-variant-numeric:tabular-nums}
+.checklist-heading{padding:21px 20px 12px}
+.checklist-heading>p,.checklist-profile,.checklist-meta,.checklist-foot{font-size:13px;color:#4a5f69;line-height:1.55}
+.checklist-heading p,.checklist-heading h3{margin:0}
+.checklist-heading h3{font-weight:650;font-size:23px;line-height:1.35;margin:8px 0;overflow-wrap:anywhere}
+.checklist-meta{display:flex;flex-wrap:wrap;gap:4px 14px}
+.checklist-meta strong{color:#1a4f54}
+.checklist-profile{margin:0 20px 16px}
+.checklist-scroll{overflow:auto}
+.checklist-scroll:focus-visible{outline:2px solid #31626d;outline-offset:-2px}
+.checklist-sheet .checklist-table{width:100%;min-width:610px;border:0;border-spacing:0;border-collapse:collapse;table-layout:fixed;color:#293f48}
+.checklist-table caption{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.checklist-sheet .checklist-table :is(th,td){padding:9px 8px;white-space:normal;text-align:left;vertical-align:top;line-height:1.4;overflow-wrap:anywhere;font-size:14px;border:0;border-bottom:1px solid #dde3e5}
+.checklist-sheet .checklist-table th{font-weight:520;font-size:12px;background:#f0f4f4;color:#34515b;border-block:1px solid #d6dfe0}
+.checklist-sheet .checklist-table :is(th,td):first-child{width:8%;text-align:center}
+.checklist-table th:nth-child(2){width:23%}
+.checklist-table th:nth-child(3){width:33%}
+.checklist-table th:nth-child(4){width:14%}
+.checklist-table th:nth-child(5){width:14%}
+.checklist-table th:nth-child(6){width:8%}
+.checklist-sheet .checklist-table td{color:#283f49}
+.checklist-table b{font-weight:550}
+.checklist-table small{display:block;line-height:1.45;color:#4b6169;margin-top:3px;font-size:12px}
+.checklist-table tr:last-child td{border-bottom:0}
+.checklist-foot,.checklist-empty{margin:0;padding:14px 20px;border-top:1px solid #d6dfe0}
+.checklist-foot{color:#4e626b}
+.checklist-review,.checklist-legacy{margin:0 20px 16px;font-size:13px;color:#455963;line-height:1.55}
+.checklist-review>div{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.checklist-review strong{color:#2a464c;font-weight:550}
+.checklist-review button{color:#22515a;background:none;border:0;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px}
+.checklist-review ul{list-style:none;margin:7px 0 0;padding:0}
+.checklist-appendix{display:none}
+.checklist-review li{border-top:1px solid #dde3e5;padding:7px 0}
+.checklist-review li b{font-weight:550}
+.checklist-review li span{color:#634724;margin-right:8px}
+.checklist-review li p{margin:3px 0 0}
+@media screen and (max-width:640px){
+  .checklist-json{margin-inline-start:0}
+  .checklist-actions .button{min-height:40px}
+  .checklist-heading{padding:17px 14px 10px}
+  .checklist-heading h3{font-size:20px}
+  .checklist-profile{margin:0 14px 14px}
+  .checklist-foot{padding:10px 14px}
+}
+@page checklist{size:A4 portrait;margin:15mm 13mm}
+@media print{
+  html:has(.checklist-sheet),body:has(.checklist-sheet){page:checklist;margin:0!important;padding:0!important;height:auto!important;min-height:0!important;overflow:visible!important;background:white!important}
+  body:has(.checklist-sheet)>:not(.modal-backdrop){display:none!important}
+  body:has(.checklist-sheet)>.modal-backdrop:not(:has(.checklist-sheet)){display:none!important}
+  .modal-backdrop:has(.checklist-sheet),.modal:has(.checklist-sheet),.modal-body:has(.checklist-sheet){
+    page:checklist;position:static!important;display:block!important;inset:auto!important;box-sizing:border-box;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;overflow:visible!important;
+    margin:0!important;padding:0!important;border:none!important;border-radius:0!important;outline:0!important;box-shadow:none!important;background:white!important;transform:none!important;backdrop-filter:none!important;animation:none!important
+  }
+  .modal:has(.checklist-sheet)>header,.modal-body:has(.checklist-sheet)>:not(.checklist-sheet){display:none!important}
+  .checklist-sheet,.checklist-scroll{page:checklist;display:block;overflow:visible;border:0;border-radius:0}
+  .checklist-heading{padding:0 0 2mm}
+  .checklist-profile{margin:0 0 3mm}
+  .checklist-sheet .checklist-table{min-width:0!important;width:100%;display:table}
+  .checklist-table thead{display:table-header-group}
+  .checklist-table tr{break-inside:avoid;page-break-inside:avoid}
+  .checklist-sheet .checklist-table :is(td,th){font-size:9pt;padding:2mm 1mm;color:#18252b}
+  .checklist-table small,.checklist-foot{font-size:8.5pt}
+  .checklist-foot{padding:3mm 0}
+  .checklist-review,.checklist-legacy{margin:0 0 3mm}
+  .checklist-review:not(.checklist-appendix) ul{display:none}
+  .checklist-print-summary{display:block;margin:0 0 3mm;font-size:9pt;line-height:1.5}
+  .checklist-appendix{display:block;margin-top:5mm}
+  .checklist-appendix h4{font-size:14pt;margin:0 0 3mm;padding:0;break-after:avoid}
+  .checklist-review li{break-inside:avoid}
+  .checklist-review button{display:none}
+}
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.liaoning.gaokao.android.LiveJavaTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-10T04:11:44" hostname="LAPTOP-RLV1GBG9" time="1.068">
+  <properties/>
+  <testcase name="androidAndWebShareProfilesPlansAndConflictChecks" classname="cn.liaoning.gaokao.android.LiveJavaTest" time="1.068"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

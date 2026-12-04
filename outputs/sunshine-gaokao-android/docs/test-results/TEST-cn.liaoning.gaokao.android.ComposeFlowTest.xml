@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.liaoning.gaokao.android.ComposeFlowTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-09T09:35:00" hostname="LAPTOP-RLV1GBG9" time="12.962">
+  <properties/>
+  <testcase name="historyShowsActualYearsAndSupportsSelection" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="9.251"/>
+  <testcase name="deletionNeedsExplicitConfirmation" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="2.224"/>
+  <testcase name="missingPlanDisablesGenerationRatherThanSimulatingSuccess" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.512"/>
+  <testcase name="loginRequiresCredentialsAndCanSwitchToRegister" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.975"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

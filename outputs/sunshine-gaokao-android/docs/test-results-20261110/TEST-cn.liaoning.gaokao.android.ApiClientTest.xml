@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.liaoning.gaokao.android.ApiClientTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-10T04:11:34" hostname="LAPTOP-RLV1GBG9" time="0.566">
+  <properties/>
+  <testcase name="explicitCsrfRejectionRetriesOnceWithFreshSession" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.508"/>
+  <testcase name="conflictsAreSurfacedAndNeverRetried" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.029"/>
+  <testcase name="cookiesAndRotatedCsrfReachJavaContract" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.013"/>
+  <testcase name="releaseRejectsCleartextAndCredentialUrls" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.004"/>
+  <testcase name="mergedScoreBandsRemainIntervals" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.001"/>
+  <testcase name="payloadOnlyContainsEditableIdsAndLocks" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.003"/>
+  <testcase name="exportPreservesRawSnapshot" classname="cn.liaoning.gaokao.android.ApiClientTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

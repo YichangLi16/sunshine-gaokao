@@ -1,0 +1,25 @@
+[Unit]
+Description=Sunshine Gaokao
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=sunshine-gaokao
+WorkingDirectory=/var/lib/sunshine-gaokao
+EnvironmentFile=/etc/sunshine-gaokao/site.env
+Environment=GK_MODE=production
+Environment=GK_FRONTEND=/opt/sunshine-gaokao/current/web
+Environment=GK_PORT=8081
+ExecStart=/usr/bin/java -Dfile.encoding=UTF-8 -jar /opt/sunshine-gaokao/current/server.jar
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

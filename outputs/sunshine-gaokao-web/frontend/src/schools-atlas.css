@@ -1,0 +1,176 @@
+.school-atlas { --atlas-ink:#162f2b; --atlas-green:#174c44; --atlas-muted:#526860; --atlas-rule:#d7ded5; --atlas-paper:#fffefa; color:var(--atlas-ink); scroll-margin-top:90px; }
+.school-atlas .atlas-heading { display:flex; justify-content:space-between; align-items:end; gap:20px; margin:4px 0 24px; }
+.school-atlas .atlas-heading h1,.school-atlas .atlas-school-info h1 { margin:0; color:inherit; font-size:clamp(36px,4.4vw,66px); font-weight:650; line-height:1.16; letter-spacing:-.055em; }
+.school-atlas .atlas-heading p,.school-atlas .atlas-major-head p { line-height:1.65; margin:10px 0 0; font-size:15px; color:var(--atlas-muted); }
+.school-atlas .atlas-year { color:var(--atlas-green); font-size:14px; white-space:nowrap; padding:5px 0; }
+.school-atlas .atlas-search { display:flex; align-items:center; gap:12px; min-width:0; padding:7px 13px 7px 18px; border:1px solid #c1cec4; background:var(--atlas-paper); border-radius:13px; min-height:55px; box-shadow:0 2px 5px #193c2c06; }
+.school-atlas .atlas-search:focus-within { outline:2px solid #598778; outline-offset:2px; }
+.school-atlas .atlas-search label { display:flex; flex:1; align-items:center; gap:12px; min-width:0; color:var(--atlas-green); }
+.school-atlas .atlas-search input,.school-atlas .atlas-search select { min-width:0; border:0; background:transparent; color:var(--atlas-ink); font:inherit; box-shadow:none; }
+.school-atlas .atlas-search input { width:100%; padding:6px 0; outline:none; }
+.school-atlas .atlas-search input::placeholder { color:#64766c; }
+.school-atlas .atlas-search select { width:auto; max-width:138px; padding:6px 5px 6px 15px; border-left:1px solid var(--atlas-rule); border-radius:0; font-size:14px; cursor:pointer; }
+.school-atlas .atlas-clear { background:transparent; border:0; color:var(--atlas-green); font-size:13px; cursor:pointer; }
+.atlas-filter-panel {margin-top:12px;}
+.atlas-filter-row {display:flex; align-items:center; flex-wrap:wrap; gap:8px;}
+.school-atlas .atlas-filter {
+  position:relative; display:grid; grid-template-columns:auto minmax(0,1fr) auto;
+  align-items:center; column-gap:9px; padding:0 11px; height:40px; box-sizing:border-box;
+  background:var(--atlas-paper); color:var(--atlas-ink); border:1px solid var(--atlas-rule); border-radius:9px;
+  min-width:0; cursor:pointer; isolation:isolate;
+}
+.atlas-filter-caption {font-size:12px; line-height:1.4; color:var(--atlas-muted);}
+.atlas-filter-value {font-size:14px; font-weight:600; line-height:1.4;}
+.school-atlas .atlas-filter>select {
+  position:absolute; inset:0; z-index:1; width:100%; height:100%; opacity:0;
+  margin:0; font:inherit; font-size:14px; cursor:inherit;
+}
+.atlas-filter>svg {pointer-events:none; color:var(--atlas-muted);}
+.atlas-filter:nth-child(1) {min-width:160px;}
+.atlas-filter:nth-child(2) {min-width:153px;}
+.atlas-filter:nth-child(3) {min-width:143px;}
+.atlas-filter[data-active=true] {background:#e8f1e9; border-color:#9bb9a5;}
+.atlas-filter[data-disabled=true] {background:#f0f1ec; border-color:#e0e3da; cursor:default;}
+.atlas-filter[data-disabled=true] .atlas-filter-value {color:#606e64;}
+.school-atlas .atlas-filter:focus-within {outline:2px solid #477765; outline-offset:2px;}
+.school-atlas .atlas-filter>select:focus-visible {outline:none;}
+.school-atlas .atlas-reset,.school-atlas .atlas-filter-error button {
+  display:inline-flex; align-items:center; gap:6px; min-height:36px; padding:3px 8px; border:0;
+  background:transparent; color:var(--atlas-green); font:inherit; font-size:13px; cursor:pointer;
+}
+.atlas-reset:hover,.atlas-filter-error button:hover {text-decoration:underline;}
+.atlas-filter-error {font-size:13px; color:var(--atlas-muted);}
+@media(max-width:720px) {
+  .atlas-filter-row {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px;}
+  .school-atlas .atlas-filter {width:100%; min-width:0; height:auto; min-height:53px; padding:6px 8px; grid-template-columns:minmax(0,1fr) 14px; gap:1px 2px;}
+  .atlas-filter-caption {grid-column:1/-1; font-size:11px;}
+  .atlas-filter-value {overflow-wrap:anywhere;}
+  .atlas-filter-row .atlas-reset {justify-self:start; grid-column:1/-1;}
+}
+.school-atlas .atlas-indexbar { display:flex; justify-content:space-between; align-items:center; gap:12px; margin:24px 0 16px; color:var(--atlas-muted); font-size:14px; }
+.school-atlas .atlas-indexbar b,.school-atlas .atlas-count b { color:var(--atlas-ink); font-variant-numeric:tabular-nums; }
+.school-atlas .atlas-view { display:inline-flex; border:1px solid #ccd6cc; padding:3px; border-radius:11px; background:#eaf0e8; gap:2px; }
+.school-atlas .atlas-view button,.school-atlas .atlas-pages button,.school-atlas .atlas-back { display:inline-flex; align-items:center; justify-content:center; gap:7px; background:transparent; border:0; cursor:pointer; color:var(--atlas-muted); font:inherit; }
+.school-atlas .atlas-view button { border-radius:8px; font-size:13px; padding:7px 11px; }
+.school-atlas .atlas-view button[aria-pressed="true"] { background:#fffefa; color:var(--atlas-ink); box-shadow:0 1px 4px #203e2926; font-weight:650; }
+.school-atlas .atlas-grid { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px 20px; }
+.school-atlas .atlas-card { position:relative; display:flex; flex-direction:column; grid-column:span 4; border-radius:14px; border:1px solid var(--atlas-rule); background:var(--atlas-paper); padding:0; box-shadow:none; overflow:hidden; animation:none; transform:none; transition:border-color .22s ease,box-shadow .22s ease; }
+.school-atlas .atlas-card::before,.school-atlas .atlas-card::after { display:none; }
+.school-atlas .atlas-card-surface { flex:1; min-width:0; }
+.school-atlas .atlas-card-media { height:clamp(145px,13vw,205px); width:100%; overflow:hidden; background:#e2e9df; }
+.school-atlas .atlas-card-media .campus-photo,.school-atlas .atlas-hero-image .campus-photo { display:block; width:100%; height:100%; object-fit:cover; }
+.school-atlas .atlas-gallery .atlas-card:nth-child(-n+3) .atlas-card-media { height:clamp(185px,16vw,258px); }
+.school-atlas .atlas-gallery:has(.atlas-card:nth-child(3)) .atlas-card:first-child { grid-column:span 6; }
+.school-atlas .atlas-gallery:has(.atlas-card:nth-child(3)) .atlas-card:nth-child(2),.school-atlas .atlas-gallery:has(.atlas-card:nth-child(3)) .atlas-card:nth-child(3){ grid-column:span 3; }
+.school-atlas .atlas-gallery .atlas-card-media img { transition:transform .55s cubic-bezier(.2,.7,.2,1); }
+.school-atlas .atlas-card-body { padding:16px 19px 9px; }
+.school-atlas .atlas-loc,.school-atlas .atlas-hero-loc { display:flex; flex-wrap:wrap; align-items:center; gap:5px; color:var(--atlas-muted); font-size:12px; min-height:18px; }
+.school-atlas .atlas-loc span { padding-left:9px; margin-left:3px; border-left:1px solid #c4cec5; line-height:1; }
+.school-atlas .atlas-loc span:first-child { padding:0; border:0; margin:0; }
+.school-atlas .atlas-open { position:static; display:flex; align-items:center; justify-content:space-between; width:100%; padding:0; margin:6px 0 8px; border:0; border-radius:0; text-align:left; color:var(--atlas-ink); background:transparent; cursor:pointer; }
+.school-atlas .atlas-open::after { content:''; position:absolute; inset:0; z-index:1; }
+.school-atlas .atlas-open h2 { margin:0; color:inherit; font-size:clamp(17px,1.48vw,25px); line-height:1.35; font-weight:660; letter-spacing:-.034em; overflow-wrap:anywhere; }
+.school-atlas .atlas-open>svg { flex:none; margin-left:6px; color:var(--atlas-green); transition:transform .25s ease; }
+.school-atlas .atlas-card-facts { display:flex; flex-wrap:wrap; align-items:center; column-gap:14px; row-gap:3px; color:var(--atlas-muted); font-size:12px; font-variant-numeric:tabular-nums; }
+.school-atlas .atlas-card-facts b { color:var(--atlas-green); font-weight:650; }
+.school-atlas .atlas-card-foot { padding:0 19px 13px; }
+.school-atlas .atlas-card-foot:empty { display:none; }
+.school-atlas .atlas-card-foot .campus-credit,.school-atlas .atlas-school-info .campus-credit { display:inline-flex; position:relative; left:auto; bottom:auto; align-items:center; gap:5px; margin:0; padding:3px 0; width:fit-content; border:0; border-radius:0; background:transparent; color:var(--atlas-green); font-size:12px; z-index:2; text-decoration:underline; text-decoration-color:#9eafa7; text-underline-offset:4px; }
+.school-atlas .atlas-card:focus-within { outline:2px solid #336953; outline-offset:3px; }
+.school-atlas .atlas-list { display:flex; flex-direction:column; gap:0; border-top:1px solid var(--atlas-rule); }
+.school-atlas .atlas-list .atlas-card { display:flex; flex-direction:row; align-items:center; border:0; border-bottom:1px solid var(--atlas-rule); border-radius:0; padding:12px 5px; background:transparent; }
+.school-atlas .atlas-list .atlas-card-surface { display:flex; align-items:center; gap:18px; }
+.school-atlas .atlas-list .atlas-card-media { width:88px; height:61px; border-radius:8px; flex:none; }
+.school-atlas .atlas-list .atlas-card-body { display:grid; align-items:center; grid-template-columns:minmax(120px,1.4fr) minmax(95px,.7fr) minmax(160px,.9fr); gap:10px 16px; padding:0; flex:1; min-width:0; }
+.school-atlas .atlas-list .atlas-open { grid-column:1; grid-row:1; margin:0; }
+.school-atlas .atlas-list .atlas-open h2 { font-size:17px; }
+.school-atlas .atlas-list .atlas-open>svg { display:none; }
+.school-atlas .atlas-list .atlas-loc { grid-column:2; grid-row:1; }
+.school-atlas .atlas-list .atlas-card-foot { padding:0 12px 0 20px; flex:none; }
+.school-atlas .atlas-list .atlas-card-facts { row-gap:2px; }
+.school-atlas .atlas-pages { display:flex; justify-content:end; align-items:center; gap:10px; margin:25px 0; font-size:14px; }
+.school-atlas .atlas-pages>span { margin-right:auto; color:var(--atlas-muted); }
+.school-atlas .atlas-pages button { background:var(--atlas-paper); border:1px solid var(--atlas-rule); padding:8px 12px; border-radius:8px; }
+.school-atlas .atlas-pages button:disabled { opacity:.48; cursor:default; }
+.school-atlas .atlas-back { font-size:14px; color:var(--atlas-green); padding:8px 5px; min-height:40px; margin:4px 0 6px -3px; }
+.school-atlas .atlas-school-hero { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); border-radius:19px; overflow:hidden; min-height:240px; background:#164339; }
+.school-atlas .atlas-school-info { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:19px; padding:clamp(24px,3.4vw,54px); color:#fffefa; }
+.school-atlas .atlas-school-info h1 { font-size:clamp(32px,4.2vw,60px); line-height:1.25; }
+.school-atlas .atlas-school-info h1:focus { outline:none; }
+.school-atlas .atlas-hero-loc,.school-atlas .atlas-school-meta,.school-atlas .atlas-school-info .campus-credit { color:#dcf0e4; }
+.school-atlas .atlas-school-meta { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13px; font-variant-numeric:tabular-nums; }
+.school-atlas .atlas-school-meta b { font-weight:600; }
+.school-atlas .atlas-hero-image { min-width:0; min-height:240px; position:relative; }
+.school-atlas .atlas-hero-image>.campus-image-shell,.school-atlas .atlas-hero-image>.campus-photo-fallback { position:absolute; inset:0; }
+.school-atlas .atlas-major-head { display:flex; justify-content:space-between; align-items:center; gap:20px; margin:30px 0 19px; }
+.school-atlas .atlas-major-head h2 { font-size:clamp(23px,2.3vw,32px); letter-spacing:-.045em; margin:0; }
+.school-atlas .atlas-major-head p { font-size:13px; margin:3px 0 0; }
+.school-atlas .atlas-major-head .atlas-search { min-height:44px; width:min(440px,50%); }
+.school-atlas .atlas-count { border-bottom:1px solid var(--atlas-rule); color:var(--atlas-muted); margin:0; padding-bottom:12px; font-size:13px; }
+.school-atlas .atlas-majors { gap:0; }
+.school-atlas .atlas-majors .major-row { border:0; border-bottom:1px solid var(--atlas-rule); margin:0; border-radius:0; background:transparent; box-shadow:none; padding:19px 5px; animation:none; backdrop-filter:none; }
+.school-atlas .atlas-majors .major-mark { border:0; background:#e2ece0; color:#245342; border-radius:10px; }
+.school-atlas .atlas-majors .faculty-mark { background:#fff; }
+.school-atlas .atlas-majors .major-name h3,.school-atlas .atlas-majors .major-metric b { color:var(--atlas-ink); }
+.school-atlas .atlas-majors .major-name small,.school-atlas .atlas-majors .major-name p,.school-atlas .atlas-majors .major-metric span { color:var(--atlas-muted); }
+.school-atlas .atlas-majors .major-name p { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.school-atlas .atlas-majors .major-name small,.school-atlas .atlas-majors .major-metric span { font-size:12px; }
+.school-atlas .atlas-majors .major-name p { font-size:13px; line-height:1.65; }
+.school-atlas .atlas-majors .major-actions { display:flex; align-items:center; }
+@media(min-width:950px) and (max-width:1150px){
+ .school-atlas .atlas-majors .major-row { display:grid; grid-template-columns:58px minmax(0,1fr) auto auto auto; gap:14px; }
+ .school-atlas .atlas-majors .major-mark { width:58px; height:64px; }
+ .school-atlas .atlas-majors .major-actions { gap:5px; }
+ .school-atlas .atlas-majors .major-actions>button { padding-inline:9px; }
+}
+@media(min-width:641px) and (max-width:949px){
+ .school-atlas .atlas-majors .major-row { display:grid; grid-template-columns:62px minmax(100px,1fr) auto auto; gap:8px 16px; padding:15px 3px; }
+ .school-atlas .atlas-majors .major-mark { width:58px; height:62px; }
+ .school-atlas .atlas-majors .major-actions { grid-column:2/-1; justify-self:end; }
+ .school-atlas .atlas-majors .major-metric span { margin-bottom:3px; }
+}
+.school-atlas .atlas-empty { text-align:center; padding:54px 20px; border-block:1px solid var(--atlas-rule); color:var(--atlas-muted); }
+.school-atlas .atlas-empty h2 { font-size:19px; color:var(--atlas-ink); margin:8px 0; }
+.school-atlas .atlas-empty p { font-size:14px; margin:6px 0 15px; }
+@media(hover:hover){
+ .school-atlas .atlas-card:hover { transform:none; border-color:#a6baaa; box-shadow:0 6px 18px #214b3510; }
+ .school-atlas .atlas-list .atlas-card:hover { background:#eef3eb; box-shadow:none; }
+ .school-atlas .atlas-gallery .atlas-card:hover .campus-photo { transform:translate(var(--atlas-x,0px),var(--atlas-y,0px)) scale(1.04); }
+ .school-atlas .atlas-card:hover .atlas-open>svg { transform:translateX(3px); }
+ .school-atlas .atlas-back:hover,.school-atlas .atlas-clear:hover { text-decoration:underline; }
+}
+@media(max-width:920px){
+ .school-atlas .atlas-gallery .atlas-card,.school-atlas .atlas-gallery:has(.atlas-card:nth-child(3)) .atlas-card:nth-child(-n+3) { grid-column:span 6; }
+ .school-atlas .atlas-gallery .atlas-card .atlas-card-media { height:175px; }
+ .school-atlas .atlas-list .atlas-card-body { grid-template-columns:minmax(100px,1fr) minmax(90px,.65fr); }
+ .school-atlas .atlas-list .atlas-card-facts { grid-column:1/-1; }
+}
+@media(max-width:640px){
+ .school-atlas .atlas-heading { flex-direction:column; align-items:flex-start; gap:4px; margin-bottom:15px; }
+ .school-atlas .atlas-heading h1 { font-size:36px; }
+ .school-atlas .atlas-heading p { font-size:14px; margin-top:6px; }
+ .school-atlas .atlas-year { font-size:12px; }
+ .school-atlas .atlas-indexbar { margin:16px 0 12px; }
+ .school-atlas .atlas-view button { padding:7px 8px; font-size:12px; }
+ .school-atlas .atlas-search { gap:5px; padding-left:10px; padding-right:5px; }
+ .school-atlas .atlas-search label { gap:6px; }
+ .school-atlas .atlas-search select { padding-left:5px; font-size:13px; }
+ .school-atlas .atlas-grid.atlas-gallery { display:flex; flex-direction:column; gap:16px; }
+ .school-atlas .atlas-gallery .atlas-card .atlas-card-media { height:auto; aspect-ratio:2.05; }
+ .school-atlas .atlas-open h2 { font-size:21px; }
+ .school-atlas .atlas-list .atlas-card { flex-wrap:wrap; row-gap:3px; padding:12px 0; }
+ .school-atlas .atlas-list .atlas-card-surface { gap:11px; flex-basis:100%; }
+ .school-atlas .atlas-list .atlas-card-media { width:66px; height:59px; }
+ .school-atlas .atlas-list .atlas-card-body { display:flex; flex-direction:column; gap:3px; align-items:stretch; }
+ .school-atlas .atlas-list .atlas-open { order:-1; }
+ .school-atlas .atlas-list .atlas-card-foot { margin-left:77px; padding:0; }
+ .school-atlas .atlas-school-hero { display:flex; flex-direction:column-reverse; min-height:0; border-radius:13px; }
+ .school-atlas .atlas-hero-image { min-height:0; aspect-ratio:2.1; }
+ .school-atlas .atlas-school-info { padding:20px; gap:9px; }
+ .school-atlas .atlas-school-info h1 { font-size:34px; }
+ .school-atlas .atlas-major-head { align-items:stretch; flex-direction:column; gap:11px; margin:22px 0 14px; }
+ .school-atlas .atlas-major-head .atlas-search { width:100%; }
+}
+@media(prefers-reduced-motion:reduce){
+ .school-atlas .atlas-card,.school-atlas .atlas-gallery .atlas-card-media img,.school-atlas .atlas-open>svg { transition:none!important; transform:none!important; }
+}

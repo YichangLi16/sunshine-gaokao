@@ -1,0 +1,15 @@
+package cn.liaoning.gaokao.service;
+import cn.liaoning.gaokao.mapper.Store;
+import cn.liaoning.gaokao.web.Api;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import java.util.*;
+@Service public class Profiles {
+ public record Input(int year,int version,String displayName,Integer score,Integer rank,String rankSource,String first,List<String> seconds,String majors,Integer budget){}
+ private final Store db;private final ObjectMapper json;
+ public Profiles(Store db,ObjectMapper json){this.db=db;this.json=json;}
+ public Map<String,Object> get(long user,int year){var raw=db.profile(user,year);if(raw==null)return null;Map<String,Object> p=new LinkedHashMap<>(raw);try{p.put("seconds",json.readValue(String.valueOf(p.remove("secondsJson")),List.class));p.put("preferences",json.readValue(String.valueOf(p.remove("preferencesJson")),Map.class));return p;}catch(Exception e){throw new IllegalStateException("Invalid profile data",e);}}
+ @Transactional public Map<String,Object> save(long user,Input input,String request){validate(input);db.lockUser(user);var current=db.profile(user,input.year);int version=current==null?0:((Number)current.get("version")).intValue();if(input.version!=version)throw Api.fail(409,"PROFILE_CONFLICT","档案已在其他页面更新，请重新载入后保存");try{Map<String,Object> row=new HashMap<>();row.put("user",user);row.put("year",input.year);row.put("version",version+1);row.put("displayName",input.displayName.trim());row.put("first",input.first);row.put("secondsJson",json.writeValueAsString(input.seconds));row.put("rank",input.rank);row.put("rankSource",input.rankSource);var prefs=new HashMap<String,Object>();prefs.put("majors",input.majors==null?"":input.majors);prefs.put("budget",input.budget);row.put("preferencesJson",json.writeValueAsString(prefs));db.insertProfile(row);db.insertScore(((Number)row.get("id")).longValue(),input.score);db.audit(user,"SAVE_PROFILE","PROFILE",String.valueOf(row.get("id")),request);return get(user,input.year);}catch(com.fasterxml.jackson.core.JsonProcessingException e){throw new IllegalStateException(e);}}
+ public static void validate(Input p){if(p.year<2022||p.year>2035)throw Api.fail(422,"INVALID_YEAR","请选择2022至2035年的报考年度");if(p.displayName==null||p.displayName.isBlank()||p.displayName.length()>32)throw Api.fail(422,"INVALID_NAME","称呼需为1–32个字符");if(p.score!=null&&(p.score<0||p.score>750)||p.rank!=null&&(p.rank<1||p.rank>2000000))throw Api.fail(422,"INVALID_SCORE","请检查文化成绩和位次范围");if(!Set.of("物理","历史").contains(p.first==null?"":p.first)||p.seconds==null||p.seconds.size()!=2||new HashSet<>(p.seconds).size()!=2||!Set.of("化学","生物","思想政治","地理").containsAll(p.seconds))throw Api.fail(422,"INVALID_SUBJECT","请选择首选科目及两门不同的再选科目");if(!Set.of("本人提供","一分一段区间").contains(p.rankSource==null?"":p.rankSource))throw Api.fail(422,"INVALID_RANK_SOURCE","请选择位次来源");if(p.budget!=null&&(p.budget<0||p.budget>10000000)||p.majors!=null&&p.majors.length()>500)throw Api.fail(422,"INVALID_PREFERENCE","请检查专业偏好和学费上限");}
+}

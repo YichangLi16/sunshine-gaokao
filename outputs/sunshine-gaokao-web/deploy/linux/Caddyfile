@@ -1,0 +1,11 @@
+# Replace this host with the host in GK_PUBLIC_ORIGIN.
+admissions.example.org {
+    encode zstd gzip
+    header Strict-Transport-Security "max-age=31536000"
+    header X-Content-Type-Options nosniff
+    header Referrer-Policy strict-origin-when-cross-origin
+    request_body {
+        max_size 2MB
+    }
+    reverse_proxy 127.0.0.1:8081
+}

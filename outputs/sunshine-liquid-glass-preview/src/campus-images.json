@@ -1,0 +1,122 @@
+{
+  "大连交通大学": {
+    "id": "djtu",
+    "src": "/campus/djtu.jpg",
+    "page": "https://recruit.djtu.edu.cn/",
+    "original": "https://recruit.djtu.edu.cn/_uploadimg/140526200944.jpg",
+    "credit": "大连交通大学官网",
+    "alt": "大连交通大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "59dd412dfaa529e990cf3881ca3ee8d1924933bfb9ca2f4d7a0649a31992689e"
+  },
+  "东北大学": {
+    "id": "neu",
+    "src": "/campus/neu.jpg",
+    "page": "https://www.neu.edu.cn/zjdd/xyfj.htm",
+    "original": "https://www.neu.edu.cn/__local/7/CB/DE/AC542083BAB59ECEFF4F9DCA97C_69D0DEE9_286B9.jpg",
+    "credit": "东北大学官网",
+    "alt": "东北大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "f7d68e4ce4dcf3035487f85e911aaa805fb3741e5ab6e851e30da57a744b9959"
+  },
+  "大连理工大学": {
+    "id": "dlut",
+    "src": "/campus/dlut.jpg",
+    "page": "https://news.dlut.edu.cn/ntsxq.jsp?urltype=news.NewsContentUrl&wbtreeid=1020&wbnewsid=16478",
+    "original": "https://news.dlut.edu.cn/system/resource/virtual_resource_file.jsp?afc=HUlCgaLNQ2M47boL7CYU8V7o7CsoR-MsLzCYUlCDL4LZM4-0gihFp2hmCIa0n1hRn1y4L1yYU4WRMmUbolQkUmNPM7UDnzVRoRCsMlLso7nFnRCiozLDL4nFLm7DU4CJqjfjo4OeoDnOp26N_dAs6YhXptQ0g47aLmG0LzC8M49Jqdonx&oid=1819948287&tid=1020&nid=16478&e=.jpg",
+    "credit": "大连理工大学官网",
+    "alt": "大连理工大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "8799922babb3f0ee18208953e3c5be4e82627f190a0ccf3e2ddf2266d189edbd"
+  },
+  "大连海事大学": {
+    "id": "dlmu",
+    "src": "/campus/dlmu.jpg",
+    "page": "https://bkzs.dlmu.edu.cn/info/1027/1098.htm",
+    "original": "https://bkzs.dlmu.edu.cn/__local/8/D2/91/2EDBD479BDF1BBFBF9990300DD2_2E63C498_25187.jpg",
+    "credit": "大连海事大学官网",
+    "alt": "大连海事大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "34db65481cc145eab77f631ad238c6cfce1835a309ab04b8fd49c2678adcbcb4"
+  },
+  "辽宁大学": {
+    "id": "lnu",
+    "src": "/campus/lnu.jpg",
+    "page": "https://www.lnu.edu.cn/info/12822/40979.htm",
+    "original": "https://www.lnu.edu.cn/images/12/07/05/ieffkl2x41/13b1cb9c161.jpg",
+    "credit": "辽宁大学官网",
+    "alt": "辽宁大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "eb472f7b38d96bfa7e30d466c1f3db4cf2006b1d51c41997cbad966250cc06ab"
+  },
+  "沈阳航空航天大学": {
+    "id": "sau",
+    "src": "/campus/sau.jpg",
+    "page": "https://www.sau.edu.cn/zjsh/xyfg.htm",
+    "original": "https://www.sau.edu.cn/__local/7/AE/D6/8585E30E2CC0740FEA907DF3FC0_AFE4D3C5_2A087.jpg",
+    "credit": "沈阳航空航天大学官网",
+    "alt": "沈阳航空航天大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "2d1fd5a554e335331d2aeb8c1d6fc13adcc6d783f1724100707fcb3f79ce763f"
+  },
+  "沈阳工业大学": {
+    "id": "sut",
+    "src": "/campus/sut.jpg",
+    "page": "https://www.sut.edu.cn/gdgk.htm",
+    "original": "https://www.sut.edu.cn/images/xuexiaodamenjingxiutu_fuben.jpg",
+    "credit": "沈阳工业大学官网",
+    "alt": "沈阳工业大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "da931034e069531ce2b46c422e9165acb985cbf69b29375d7b6469fe4d8c5c13"
+  },
+  "辽宁科技大学": {
+    "id": "ustl",
+    "src": "/campus/ustl.jpg",
+    "page": "https://www.ustl.edu.cn/xxgl/xyyx.htm",
+    "original": "https://www.ustl.edu.cn/images/1JHG_4848.JPG",
+    "credit": "辽宁科技大学官网",
+    "alt": "辽宁科技大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "fa32e1c506e5d930cf5c6132905ceaa000f5f2e1e43b4b457a10aaa563f52c3d"
+  },
+  "沈阳理工大学": {
+    "id": "sylu",
+    "src": "/campus/sylu.jpg",
+    "page": "https://www.sylu.edu.cn/",
+    "original": "https://www.sylu.edu.cn/__local/D/E1/22/850B006741E2CEADFA32041AB76_253E6B11_AEC1C.jpg",
+    "credit": "沈阳理工大学官网",
+    "alt": "沈阳理工大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "dc2fbc58344b3ce0cd0e2e12880412b2dbee38d6a81275948bd25d3b5cc2ee47"
+  },
+  "辽宁工程技术大学": {
+    "id": "lntu",
+    "src": "/campus/lntu.jpg",
+    "page": "https://pic.lntu.edu.cn/tp/xyfj/gdyx/fxxqzhlxy.htm",
+    "original": "https://pic.lntu.edu.cn/__local/8/6F/1C/E121C5D5F9E9E822DADE1FC1653_E533800F_443F6.jpg",
+    "credit": "辽宁工程技术大学官网",
+    "alt": "辽宁工程技术大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "4b8a715f18d8344312d3437233ec48403669630d6d796675c3783e25306f11c2"
+  },
+  "沈阳建筑大学": {
+    "id": "sjzu",
+    "src": "/campus/sjzu.jpg",
+    "page": "https://www.sjzu.edu.cn/",
+    "original": "https://www.sjzu.edu.cn/__local/7/7F/A2/9F5F9488C323C3A75037AD94749_2BA38A48_54E41.jpg",
+    "credit": "沈阳建筑大学官网",
+    "alt": "沈阳建筑大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "566aacd527df354cfcd03a8849e2c70b264ad3172e7727b49759be0258b5916f"
+  },
+  "沈阳师范大学": {
+    "id": "synu",
+    "src": "/campus/synu.jpg",
+    "page": "https://www.synu.edu.cn/807/listm.htm",
+    "original": "https://www.synu.edu.cn/_upload/article/images/f4/49/8f5bf81d4496b7a07faca2c10ad5/3366b397-c1b9-4c4a-a0a4-97b834641d9b_s.jpg",
+    "credit": "沈阳师范大学官网",
+    "alt": "沈阳师范大学官网校园照片",
+    "retrieved": "2026-11-04",
+    "sha256": "d08c91f0337648889dd05424f2704ac159c26a002cde44b88a51a566c5bf2d43"
+  }
+}

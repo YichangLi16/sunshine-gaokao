@@ -1,0 +1,6 @@
+.plan-lock-setting{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:10px}
+.plan-lock-setting label{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;color:#53647d;background:#f0f3f7;border-radius:8px}
+.plan-lock-setting label[data-locked=true]{color:#31588e;background:#e5eef9}
+.plan-lock-setting select{font:inherit;font-size:13px;color:inherit;background:transparent;border:0;cursor:pointer}
+.plan-lock-setting small,.product-plan-row .plan-lock-notice{font-size:13px;line-height:1.55;color:#465570}
+.product-plan-row .plan-lock-notice{margin:6px 0 0}

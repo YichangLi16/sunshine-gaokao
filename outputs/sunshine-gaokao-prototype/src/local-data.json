@@ -1,0 +1,5463 @@
+{
+  "items": [
+    {
+      "school": "东北大学",
+      "code": "0145",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化类",
+      "majorCode": "1P",
+      "requirement": "首选物理，再选化学",
+      "score2025": 635,
+      "rank2025": 4735,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 480,
+      "note": "（自动化、电气工程及其自动化、测控技术与仪器、电子科学与技术、工业智能）（入学后部分课程采用英文教材和英语授课，外语语种为非英语的考生请慎重报考）",
+      "id": "LN-0145-1P",
+      "history": [
+        {
+          "year": 2022,
+          "score": 616,
+          "rank": 5859,
+          "row": 60780,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 629,
+          "rank": 5494,
+          "row": 41079,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 640,
+          "rank": 5273,
+          "row": 21129,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 635,
+          "rank": 4735,
+          "row": 480,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 160,
+        "fee": "6240",
+        "requirement": "首选物理，再选化学",
+        "row": 516,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "东北大学",
+      "code": "0145",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "计算机类",
+      "majorCode": "1T",
+      "requirement": "首选物理，再选化学",
+      "score2025": 629,
+      "rank2025": 5882,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 488,
+      "note": "（软件工程、信息安全、数字媒体技术）（入学后部分课程采用英文教材和英语授课，外语语种为非英语的考生请慎重报考。学年学费标准大一大二5200元/年，大三大四16000元/年）",
+      "id": "LN-0145-1T",
+      "history": [
+        {
+          "year": 2022,
+          "score": 623,
+          "rank": 4550,
+          "row": 60777,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 614,
+          "rank": 6223,
+          "row": 60781,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 636,
+          "rank": 4407,
+          "row": 41076,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 626,
+          "rank": 5973,
+          "row": 41080,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 636,
+          "rank": 6006,
+          "row": 21131,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 629,
+          "rank": 5882,
+          "row": 488,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 190,
+        "fee": "16000",
+        "requirement": "首选物理，再选化学",
+        "row": 515,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "大连理工大学",
+      "code": "0141",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "计算机类",
+      "majorCode": "32",
+      "requirement": "首选物理，再选化学",
+      "score2025": 618,
+      "rank2025": 8439,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 6429,
+      "note": "（中外合作办学）（软件工程（中外合作办学）、数字媒体技术（中外合作办学）、物联网工程（中外合作办学））（就读大连开发区校区。与日本立命馆大学合作，零起点学习日语，部分课程采用英语、日语授课，非英语语种考生慎重报考）",
+      "id": "LN-0141-32",
+      "history": [
+        {
+          "year": 2022,
+          "score": 600,
+          "rank": 9412,
+          "row": 66199,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 611,
+          "rank": 8852,
+          "row": 46729,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 622,
+          "rank": 8928,
+          "row": 26960,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 618,
+          "rank": 8439,
+          "row": 6429,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 58,
+        "fee": "98000",
+        "requirement": "首选物理，再选化学",
+        "row": 6807,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "大连理工大学",
+      "code": "0141",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "软件工程",
+      "majorCode": "46",
+      "requirement": "首选物理，再选化学",
+      "score2025": 656,
+      "rank2025": 1785,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 6404,
+      "note": "（创新班）（就读大连开发区校区。软件工程专业前两年学费5200元/年。2025年与美国加州大学欧文分校、比利时根特大学、英国布里斯托大学有联合培养项目）",
+      "id": "LN-0141-46",
+      "history": [
+        {
+          "year": 2022,
+          "score": 623,
+          "rank": 4550,
+          "row": 66182,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 637,
+          "rank": 4269,
+          "row": 46711,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 646,
+          "rank": 4209,
+          "row": 26949,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 656,
+          "rank": 1785,
+          "row": 6404,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 639,
+          "rank": 4039,
+          "row": 6416,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 2,
+        "fee": "16000",
+        "requirement": "首选物理，再选化学",
+        "row": 6837,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "大连海事大学",
+      "code": "0151",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化类",
+      "majorCode": "01",
+      "requirement": "首选物理，再选化学",
+      "score2025": 617,
+      "rank2025": 8681,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 6322,
+      "note": "（自动化、电气工程及其自动化、测控技术与仪器）",
+      "id": "LN-0151-01",
+      "history": [
+        {
+          "year": 2022,
+          "score": 599,
+          "rank": 9671,
+          "row": 66102,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 610,
+          "rank": 9065,
+          "row": 46623,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 624,
+          "rank": 8466,
+          "row": 26859,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 617,
+          "rank": 8681,
+          "row": 6322,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 44,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 6723,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "大连海事大学",
+      "code": "0151",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "计算机类",
+      "majorCode": "03",
+      "requirement": "首选物理，再选化学",
+      "score2025": 618,
+      "rank2025": 8439,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 6320,
+      "note": "（计算机科学与技术、软件工程、数据科学与大数据技术、网络工程、智能科学与技术）",
+      "id": "LN-0151-03",
+      "history": [
+        {
+          "year": 2022,
+          "score": 605,
+          "rank": 8257,
+          "row": 66099,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 615,
+          "rank": 8027,
+          "row": 46620,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 627,
+          "rank": 7763,
+          "row": 26856,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 618,
+          "rank": 8439,
+          "row": 6320,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 37,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 6725,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "辽宁大学",
+      "code": "0140",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "计算机科学与技术",
+      "majorCode": "66",
+      "requirement": "首选物理，再选化学",
+      "score2025": 604,
+      "rank2025": 12332,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 16272,
+      "note": "（沈阳、辽阳）",
+      "id": "LN-0140-66",
+      "history": [
+        {
+          "year": 2024,
+          "score": 608,
+          "rank": 12461,
+          "row": 36313,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 606,
+          "rank": 12990,
+          "row": 36315,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 604,
+          "rank": 12332,
+          "row": 16272,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 603,
+          "rank": 12662,
+          "row": 16273,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 4,
+        "fee": "5980",
+        "requirement": "首选物理，再选化学",
+        "row": 17181,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "辽宁大学",
+      "code": "0140",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "计算机科学与技术",
+      "majorCode": "AG",
+      "requirement": "首选物理，再选化学",
+      "score2025": 603,
+      "rank2025": 12662,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 16273,
+      "note": "（沈阳、辽阳）（辽宁省高校专项计划）",
+      "id": "LN-0140-AG",
+      "history": [
+        {
+          "year": 2024,
+          "score": 608,
+          "rank": 12461,
+          "row": 36313,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 606,
+          "rank": 12990,
+          "row": 36315,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 604,
+          "rank": 12332,
+          "row": 16272,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 603,
+          "rank": 12662,
+          "row": 16273,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 4,
+        "fee": "5980",
+        "requirement": "首选物理，再选化学",
+        "row": 17181,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳航空航天大学",
+      "code": "0143",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "0K",
+      "requirement": "首选物理，再选化学",
+      "score2025": 572,
+      "rank2025": 23598,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 12084,
+      "note": null,
+      "id": "LN-0143-0K",
+      "history": [
+        {
+          "year": 2022,
+          "score": 547,
+          "rank": 26229,
+          "row": 71161,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 536,
+          "rank": 30426,
+          "row": 71173,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 468,
+          "rank": 59790,
+          "row": 71198,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 552,
+          "rank": 24485,
+          "row": 52001,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 542,
+          "rank": 27827,
+          "row": 52008,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 571,
+          "rank": 23817,
+          "row": 32268,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 483,
+          "rank": 61162,
+          "row": 32300,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 572,
+          "rank": 23598,
+          "row": 12084,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 500,
+          "rank": 56548,
+          "row": 12116,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 54,
+        "fee": "50000",
+        "requirement": "首选物理，再选化学",
+        "row": 12647,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳航空航天大学",
+      "code": "0143",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "12",
+      "requirement": "首选物理，再选化学",
+      "score2025": 500,
+      "rank2025": 56548,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 12116,
+      "note": "（中外合作办学）（与乌克兰哈尔科夫国立茹可夫斯基航天航空大学合作办学，外方课程采用英语教学，请英语语种以外的其它语种考生慎报）",
+      "id": "LN-0143-12",
+      "history": [
+        {
+          "year": 2022,
+          "score": 547,
+          "rank": 26229,
+          "row": 71161,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 536,
+          "rank": 30426,
+          "row": 71173,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 468,
+          "rank": 59790,
+          "row": 71198,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 552,
+          "rank": 24485,
+          "row": 52001,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 542,
+          "rank": 27827,
+          "row": 52008,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 571,
+          "rank": 23817,
+          "row": 32268,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 483,
+          "rank": 61162,
+          "row": 32300,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 572,
+          "rank": 23598,
+          "row": 12084,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 500,
+          "rank": 56548,
+          "row": 12116,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 54,
+        "fee": "50000",
+        "requirement": "首选物理，再选化学",
+        "row": 12647,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳工业大学",
+      "code": "0142",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "C2",
+      "requirement": "首选物理，再选化学",
+      "score2025": 576,
+      "rank2025": 22057,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11597,
+      "note": "（沈阳、辽阳）",
+      "id": "LN-0142-C2",
+      "history": [
+        {
+          "year": 2022,
+          "score": 548,
+          "rank": 25878,
+          "row": 70693,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 541,
+          "rank": 28513,
+          "row": 70700,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 555,
+          "rank": 23491,
+          "row": 51525,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 547,
+          "rank": 26127,
+          "row": 51531,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 575,
+          "rank": 22453,
+          "row": 31785,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 567,
+          "rank": 25187,
+          "row": 31789,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 576,
+          "rank": 22057,
+          "row": 11597,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 571,
+          "rank": 23997,
+          "row": 11601,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 7,
+        "fee": "5700",
+        "requirement": "首选物理，再选化学",
+        "row": 12213,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳工业大学",
+      "code": "0142",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "NG",
+      "requirement": "首选物理，再选化学",
+      "score2025": 571,
+      "rank2025": 23997,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11601,
+      "note": "（沈阳、辽阳）（辽宁省高校专项计划）",
+      "id": "LN-0142-NG",
+      "history": [
+        {
+          "year": 2022,
+          "score": 548,
+          "rank": 25878,
+          "row": 70693,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 541,
+          "rank": 28513,
+          "row": 70700,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 555,
+          "rank": 23491,
+          "row": 51525,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 547,
+          "rank": 26127,
+          "row": 51531,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 575,
+          "rank": 22453,
+          "row": 31785,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 567,
+          "rank": 25187,
+          "row": 31789,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 576,
+          "rank": 22057,
+          "row": 11597,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 571,
+          "rank": 23997,
+          "row": 11601,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 7,
+        "fee": "5700",
+        "requirement": "首选物理，再选化学",
+        "row": 12213,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "大连交通大学",
+      "code": "0150",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "30",
+      "requirement": "首选物理，再选化学",
+      "score2025": 582,
+      "rank2025": 19804,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 5860,
+      "note": null,
+      "id": "LN-0150-30",
+      "history": [
+        {
+          "year": 2022,
+          "score": 559,
+          "rank": 21949,
+          "row": 65637,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 565,
+          "rank": 20454,
+          "row": 46156,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 582,
+          "rank": 20108,
+          "row": 26402,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 582,
+          "rank": 19804,
+          "row": 5860,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 39,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 6272,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "大连交通大学",
+      "code": "0150",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "软件工程",
+      "majorCode": "26",
+      "requirement": "首选物理，再选化学",
+      "score2025": 555,
+      "rank2025": 30555,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 5882,
+      "note": "（非英语语种考生慎重报考）",
+      "id": "LN-0150-26",
+      "history": [
+        {
+          "year": 2022,
+          "score": 538,
+          "rank": 29664,
+          "row": 65656,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 538,
+          "rank": 29264,
+          "row": 46173,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 553,
+          "rank": 30337,
+          "row": 26422,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 555,
+          "rank": 30555,
+          "row": 5882,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 83,
+        "fee": "12000",
+        "requirement": "首选物理，再选化学",
+        "row": 6257,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "辽宁科技大学",
+      "code": "0146",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "15",
+      "requirement": "首选物理，再选化学",
+      "score2025": 508,
+      "rank2025": 52607,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 17418,
+      "note": null,
+      "id": "LN-0146-15",
+      "history": [
+        {
+          "year": 2022,
+          "score": 471,
+          "rank": 58381,
+          "row": 76210,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 470,
+          "rank": 57178,
+          "row": 57207,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 494,
+          "rank": 55917,
+          "row": 37439,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 508,
+          "rank": 52607,
+          "row": 17418,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 451,
+          "rank": 81282,
+          "row": 17459,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 50,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 18226,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "辽宁科技大学",
+      "code": "0146",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "H2",
+      "requirement": "首选物理，再选化学",
+      "score2025": 451,
+      "rank2025": 81282,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 17459,
+      "note": "（中外合作办学）",
+      "id": "LN-0146-H2",
+      "history": [
+        {
+          "year": 2022,
+          "score": 471,
+          "rank": 58381,
+          "row": 76210,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 470,
+          "rank": 57178,
+          "row": 57207,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 494,
+          "rank": 55917,
+          "row": 37439,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 508,
+          "rank": 52607,
+          "row": 17418,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 451,
+          "rank": 81282,
+          "row": 17459,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 50,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 18226,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳理工大学",
+      "code": "0144",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "22",
+      "requirement": "首选物理，再选化学",
+      "score2025": 542,
+      "rank2025": 36421,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11916,
+      "note": null,
+      "id": "LN-0144-22",
+      "history": [
+        {
+          "year": 2022,
+          "score": 505,
+          "rank": 43124,
+          "row": 71025,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 511,
+          "rank": 39446,
+          "row": 51853,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 534,
+          "rank": 38095,
+          "row": 32108,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 542,
+          "rank": 36421,
+          "row": 11916,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 536,
+          "rank": 39226,
+          "row": 11926,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 15,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 12504,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳理工大学",
+      "code": "0144",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "AC",
+      "requirement": "首选物理，再选化学",
+      "score2025": 536,
+      "rank2025": 39226,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11926,
+      "note": "（辽宁省高校专项计划）",
+      "id": "LN-0144-AC",
+      "history": [
+        {
+          "year": 2022,
+          "score": 505,
+          "rank": 43124,
+          "row": 71025,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 511,
+          "rank": 39446,
+          "row": 51853,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 534,
+          "rank": 38095,
+          "row": 32108,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 542,
+          "rank": 36421,
+          "row": 11916,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 536,
+          "rank": 39226,
+          "row": 11926,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 15,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 12504,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "辽宁工程技术大学",
+      "code": "0147",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "33",
+      "requirement": "首选物理，再选化学",
+      "score2025": 533,
+      "rank2025": 40615,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 16476,
+      "note": "（阜新、葫芦岛）",
+      "id": "LN-0147-33",
+      "history": [
+        {
+          "year": 2022,
+          "score": 489,
+          "rank": 50184,
+          "row": 75318,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 486,
+          "rank": 51562,
+          "row": 75320,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 496,
+          "rank": 45724,
+          "row": 56285,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 494,
+          "rank": 46623,
+          "row": 56287,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 522,
+          "rank": 43066,
+          "row": 36531,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 519,
+          "rank": 44353,
+          "row": 36533,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 533,
+          "rank": 40615,
+          "row": 16476,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 532,
+          "rank": 41074,
+          "row": 16478,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 5,
+        "fee": "5700",
+        "requirement": "首选物理，再选化学",
+        "row": 17352,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "辽宁工程技术大学",
+      "code": "0147",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "AJ",
+      "requirement": "首选物理，再选化学",
+      "score2025": 532,
+      "rank2025": 41074,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 16478,
+      "note": "（阜新、葫芦岛）（辽宁省高校专项计划）",
+      "id": "LN-0147-AJ",
+      "history": [
+        {
+          "year": 2022,
+          "score": 489,
+          "rank": 50184,
+          "row": 75318,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2022,
+          "score": 486,
+          "rank": 51562,
+          "row": 75320,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 496,
+          "rank": 45724,
+          "row": 56285,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 494,
+          "rank": 46623,
+          "row": 56287,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 522,
+          "rank": 43066,
+          "row": 36531,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 519,
+          "rank": 44353,
+          "row": 36533,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 533,
+          "rank": 40615,
+          "row": 16476,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 532,
+          "rank": 41074,
+          "row": 16478,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 5,
+        "fee": "5700",
+        "requirement": "首选物理，再选化学",
+        "row": 17352,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳建筑大学",
+      "code": "0153",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "自动化",
+      "majorCode": "0G",
+      "requirement": "首选物理，再选化学",
+      "score2025": 555,
+      "rank2025": 30555,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11856,
+      "note": null,
+      "id": "LN-0153-0G",
+      "history": [
+        {
+          "year": 2022,
+          "score": 528,
+          "rank": 33609,
+          "row": 70964,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 531,
+          "rank": 31756,
+          "row": 51788,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 550,
+          "rank": 31518,
+          "row": 32050,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 555,
+          "rank": 30555,
+          "row": 11856,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 29,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 12440,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳建筑大学",
+      "code": "0153",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "计算机科学与技术",
+      "majorCode": "0L",
+      "requirement": "首选物理，再选化学",
+      "score2025": 564,
+      "rank2025": 26772,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11852,
+      "note": "（不招收单色识别不全考生）",
+      "id": "LN-0153-0L",
+      "history": [
+        {
+          "year": 2022,
+          "score": 544,
+          "rank": 27361,
+          "row": 70957,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 549,
+          "rank": 25421,
+          "row": 51782,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 441,
+          "rank": 71316,
+          "row": 51830,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 565,
+          "rank": 25893,
+          "row": 32045,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2024,
+          "score": 462,
+          "rank": 71350,
+          "row": 32090,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 564,
+          "rank": 26772,
+          "row": 11852,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 475,
+          "rank": 69090,
+          "row": 11896,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 30,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 12437,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳师范大学",
+      "code": "0166",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "软件工程",
+      "majorCode": "40",
+      "requirement": "首选物理，再选化学",
+      "score2025": 523,
+      "rank2025": 45294,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11790,
+      "note": "（前两年学费4800元/年，后两年学费13500元/年，外语课程用英语教学，非英语考生慎报）",
+      "id": "LN-0166-40",
+      "history": [
+        {
+          "year": 2022,
+          "score": 505,
+          "rank": 43124,
+          "row": 70907,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 504,
+          "rank": 42275,
+          "row": 51738,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 520,
+          "rank": 43893,
+          "row": 31981,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 523,
+          "rank": 45294,
+          "row": 11790,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 41,
+        "fee": "4800",
+        "requirement": "首选物理，再选化学",
+        "row": 12338,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    },
+    {
+      "school": "沈阳师范大学",
+      "code": "0166",
+      "subject": "物理类",
+      "batch": "本科批",
+      "major": "电子信息工程",
+      "majorCode": "16",
+      "requirement": "首选物理，再选化学",
+      "score2025": 548,
+      "rank2025": 33652,
+      "region": "辽宁",
+      "kind": "公办",
+      "sourceRow": 11779,
+      "note": null,
+      "id": "LN-0166-16",
+      "history": [
+        {
+          "year": 2022,
+          "score": 541,
+          "rank": 28513,
+          "row": 70888,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2023,
+          "score": 539,
+          "rank": 28914,
+          "row": 51719,
+          "requirement": "首选物理，再选不限"
+        },
+        {
+          "year": 2024,
+          "score": 551,
+          "rank": 31115,
+          "row": 31971,
+          "requirement": "首选物理，再选化学"
+        },
+        {
+          "year": 2025,
+          "score": 548,
+          "rank": 33652,
+          "row": 11779,
+          "requirement": "首选物理，再选化学"
+        }
+      ],
+      "plan": {
+        "count": 24,
+        "fee": "5200",
+        "requirement": "首选物理，再选化学",
+        "row": 12356,
+        "type": "普通类"
+      },
+      "source": "22-25年全国高校在辽宁的专业录取分数.xlsx"
+    }
+  ],
+  "segments": [
+    {
+      "score": 706,
+      "count": 2,
+      "cumulative": 13,
+      "interval": "12-13",
+      "row": 3
+    },
+    {
+      "score": 705,
+      "count": 3,
+      "cumulative": 16,
+      "interval": "14-16",
+      "row": 4
+    },
+    {
+      "score": 704,
+      "count": 3,
+      "cumulative": 19,
+      "interval": "17-19",
+      "row": 5
+    },
+    {
+      "score": 703,
+      "count": 0,
+      "cumulative": 19,
+      "interval": "19-19",
+      "row": 6
+    },
+    {
+      "score": 702,
+      "count": 1,
+      "cumulative": 20,
+      "interval": "20-20",
+      "row": 7
+    },
+    {
+      "score": 701,
+      "count": 4,
+      "cumulative": 24,
+      "interval": "21-24",
+      "row": 8
+    },
+    {
+      "score": 700,
+      "count": 5,
+      "cumulative": 29,
+      "interval": "25-29",
+      "row": 9
+    },
+    {
+      "score": 699,
+      "count": 6,
+      "cumulative": 35,
+      "interval": "30-35",
+      "row": 10
+    },
+    {
+      "score": 698,
+      "count": 7,
+      "cumulative": 42,
+      "interval": "36-42",
+      "row": 11
+    },
+    {
+      "score": 697,
+      "count": 6,
+      "cumulative": 48,
+      "interval": "43-48",
+      "row": 12
+    },
+    {
+      "score": 696,
+      "count": 4,
+      "cumulative": 52,
+      "interval": "49-52",
+      "row": 13
+    },
+    {
+      "score": 695,
+      "count": 6,
+      "cumulative": 58,
+      "interval": "53-58",
+      "row": 14
+    },
+    {
+      "score": 694,
+      "count": 14,
+      "cumulative": 72,
+      "interval": "59-72",
+      "row": 15
+    },
+    {
+      "score": 693,
+      "count": 5,
+      "cumulative": 77,
+      "interval": "73-77",
+      "row": 16
+    },
+    {
+      "score": 692,
+      "count": 14,
+      "cumulative": 91,
+      "interval": "78-91",
+      "row": 17
+    },
+    {
+      "score": 691,
+      "count": 18,
+      "cumulative": 109,
+      "interval": "92-109",
+      "row": 18
+    },
+    {
+      "score": 690,
+      "count": 14,
+      "cumulative": 123,
+      "interval": "110-123",
+      "row": 19
+    },
+    {
+      "score": 689,
+      "count": 15,
+      "cumulative": 138,
+      "interval": "124-138",
+      "row": 20
+    },
+    {
+      "score": 688,
+      "count": 18,
+      "cumulative": 156,
+      "interval": "139-156",
+      "row": 21
+    },
+    {
+      "score": 687,
+      "count": 11,
+      "cumulative": 167,
+      "interval": "157-167",
+      "row": 22
+    },
+    {
+      "score": 686,
+      "count": 13,
+      "cumulative": 180,
+      "interval": "168-180",
+      "row": 23
+    },
+    {
+      "score": 685,
+      "count": 33,
+      "cumulative": 213,
+      "interval": "181-213",
+      "row": 24
+    },
+    {
+      "score": 684,
+      "count": 18,
+      "cumulative": 231,
+      "interval": "214-231",
+      "row": 25
+    },
+    {
+      "score": 683,
+      "count": 31,
+      "cumulative": 262,
+      "interval": "232-262",
+      "row": 26
+    },
+    {
+      "score": 682,
+      "count": 20,
+      "cumulative": 282,
+      "interval": "263-282",
+      "row": 27
+    },
+    {
+      "score": 681,
+      "count": 30,
+      "cumulative": 312,
+      "interval": "283-312",
+      "row": 28
+    },
+    {
+      "score": 680,
+      "count": 24,
+      "cumulative": 336,
+      "interval": "313-336",
+      "row": 29
+    },
+    {
+      "score": 679,
+      "count": 30,
+      "cumulative": 366,
+      "interval": "337-366",
+      "row": 30
+    },
+    {
+      "score": 678,
+      "count": 33,
+      "cumulative": 399,
+      "interval": "367-399",
+      "row": 31
+    },
+    {
+      "score": 677,
+      "count": 32,
+      "cumulative": 431,
+      "interval": "400-431",
+      "row": 32
+    },
+    {
+      "score": 676,
+      "count": 44,
+      "cumulative": 475,
+      "interval": "432-475",
+      "row": 33
+    },
+    {
+      "score": 675,
+      "count": 36,
+      "cumulative": 511,
+      "interval": "476-511",
+      "row": 34
+    },
+    {
+      "score": 674,
+      "count": 40,
+      "cumulative": 551,
+      "interval": "512-551",
+      "row": 35
+    },
+    {
+      "score": 673,
+      "count": 45,
+      "cumulative": 596,
+      "interval": "552-596",
+      "row": 36
+    },
+    {
+      "score": 672,
+      "count": 44,
+      "cumulative": 640,
+      "interval": "597-640",
+      "row": 37
+    },
+    {
+      "score": 671,
+      "count": 56,
+      "cumulative": 696,
+      "interval": "641-696",
+      "row": 38
+    },
+    {
+      "score": 670,
+      "count": 49,
+      "cumulative": 745,
+      "interval": "697-745",
+      "row": 39
+    },
+    {
+      "score": 669,
+      "count": 43,
+      "cumulative": 788,
+      "interval": "746-788",
+      "row": 40
+    },
+    {
+      "score": 668,
+      "count": 64,
+      "cumulative": 852,
+      "interval": "789-852",
+      "row": 41
+    },
+    {
+      "score": 667,
+      "count": 66,
+      "cumulative": 918,
+      "interval": "853-918",
+      "row": 42
+    },
+    {
+      "score": 666,
+      "count": 73,
+      "cumulative": 991,
+      "interval": "919-991",
+      "row": 43
+    },
+    {
+      "score": 665,
+      "count": 57,
+      "cumulative": 1048,
+      "interval": "992-1048",
+      "row": 44
+    },
+    {
+      "score": 664,
+      "count": 62,
+      "cumulative": 1110,
+      "interval": "1049-1110",
+      "row": 45
+    },
+    {
+      "score": 663,
+      "count": 73,
+      "cumulative": 1183,
+      "interval": "1111-1183",
+      "row": 46
+    },
+    {
+      "score": 662,
+      "count": 70,
+      "cumulative": 1253,
+      "interval": "1184-1253",
+      "row": 47
+    },
+    {
+      "score": 661,
+      "count": 77,
+      "cumulative": 1330,
+      "interval": "1254-1330",
+      "row": 48
+    },
+    {
+      "score": 660,
+      "count": 74,
+      "cumulative": 1404,
+      "interval": "1331-1404",
+      "row": 49
+    },
+    {
+      "score": 659,
+      "count": 92,
+      "cumulative": 1496,
+      "interval": "1405-1496",
+      "row": 50
+    },
+    {
+      "score": 658,
+      "count": 87,
+      "cumulative": 1583,
+      "interval": "1497-1583",
+      "row": 51
+    },
+    {
+      "score": 657,
+      "count": 96,
+      "cumulative": 1679,
+      "interval": "1584-1679",
+      "row": 52
+    },
+    {
+      "score": 656,
+      "count": 106,
+      "cumulative": 1785,
+      "interval": "1680-1785",
+      "row": 53
+    },
+    {
+      "score": 655,
+      "count": 110,
+      "cumulative": 1895,
+      "interval": "1786-1895",
+      "row": 54
+    },
+    {
+      "score": 654,
+      "count": 105,
+      "cumulative": 2000,
+      "interval": "1896-2000",
+      "row": 55
+    },
+    {
+      "score": 653,
+      "count": 108,
+      "cumulative": 2108,
+      "interval": "2001-2108",
+      "row": 56
+    },
+    {
+      "score": 652,
+      "count": 120,
+      "cumulative": 2228,
+      "interval": "2109-2228",
+      "row": 57
+    },
+    {
+      "score": 651,
+      "count": 128,
+      "cumulative": 2356,
+      "interval": "2229-2356",
+      "row": 58
+    },
+    {
+      "score": 650,
+      "count": 124,
+      "cumulative": 2480,
+      "interval": "2357-2480",
+      "row": 59
+    },
+    {
+      "score": 649,
+      "count": 129,
+      "cumulative": 2609,
+      "interval": "2481-2609",
+      "row": 60
+    },
+    {
+      "score": 648,
+      "count": 120,
+      "cumulative": 2729,
+      "interval": "2610-2729",
+      "row": 61
+    },
+    {
+      "score": 647,
+      "count": 104,
+      "cumulative": 2833,
+      "interval": "2730-2833",
+      "row": 62
+    },
+    {
+      "score": 646,
+      "count": 145,
+      "cumulative": 2978,
+      "interval": "2834-2978",
+      "row": 63
+    },
+    {
+      "score": 645,
+      "count": 144,
+      "cumulative": 3122,
+      "interval": "2979-3122",
+      "row": 64
+    },
+    {
+      "score": 644,
+      "count": 128,
+      "cumulative": 3250,
+      "interval": "3123-3250",
+      "row": 65
+    },
+    {
+      "score": 643,
+      "count": 147,
+      "cumulative": 3397,
+      "interval": "3251-3397",
+      "row": 66
+    },
+    {
+      "score": 642,
+      "count": 148,
+      "cumulative": 3545,
+      "interval": "3398-3545",
+      "row": 67
+    },
+    {
+      "score": 641,
+      "count": 164,
+      "cumulative": 3709,
+      "interval": "3546-3709",
+      "row": 68
+    },
+    {
+      "score": 640,
+      "count": 164,
+      "cumulative": 3873,
+      "interval": "3710-3873",
+      "row": 69
+    },
+    {
+      "score": 639,
+      "count": 166,
+      "cumulative": 4039,
+      "interval": "3874-4039",
+      "row": 70
+    },
+    {
+      "score": 638,
+      "count": 175,
+      "cumulative": 4214,
+      "interval": "4040-4214",
+      "row": 71
+    },
+    {
+      "score": 637,
+      "count": 184,
+      "cumulative": 4398,
+      "interval": "4215-4398",
+      "row": 72
+    },
+    {
+      "score": 636,
+      "count": 146,
+      "cumulative": 4544,
+      "interval": "4399-4544",
+      "row": 73
+    },
+    {
+      "score": 635,
+      "count": 191,
+      "cumulative": 4735,
+      "interval": "4545-4735",
+      "row": 74
+    },
+    {
+      "score": 634,
+      "count": 178,
+      "cumulative": 4913,
+      "interval": "4736-4913",
+      "row": 75
+    },
+    {
+      "score": 633,
+      "count": 190,
+      "cumulative": 5103,
+      "interval": "4914-5103",
+      "row": 76
+    },
+    {
+      "score": 632,
+      "count": 191,
+      "cumulative": 5294,
+      "interval": "5104-5294",
+      "row": 77
+    },
+    {
+      "score": 631,
+      "count": 180,
+      "cumulative": 5474,
+      "interval": "5295-5474",
+      "row": 78
+    },
+    {
+      "score": 630,
+      "count": 196,
+      "cumulative": 5670,
+      "interval": "5475-5670",
+      "row": 79
+    },
+    {
+      "score": 629,
+      "count": 212,
+      "cumulative": 5882,
+      "interval": "5671-5882",
+      "row": 80
+    },
+    {
+      "score": 628,
+      "count": 198,
+      "cumulative": 6080,
+      "interval": "5883-6080",
+      "row": 81
+    },
+    {
+      "score": 627,
+      "count": 184,
+      "cumulative": 6264,
+      "interval": "6081-6264",
+      "row": 82
+    },
+    {
+      "score": 626,
+      "count": 223,
+      "cumulative": 6487,
+      "interval": "6265-6487",
+      "row": 83
+    },
+    {
+      "score": 625,
+      "count": 221,
+      "cumulative": 6708,
+      "interval": "6488-6708",
+      "row": 84
+    },
+    {
+      "score": 624,
+      "count": 234,
+      "cumulative": 6942,
+      "interval": "6709-6942",
+      "row": 85
+    },
+    {
+      "score": 623,
+      "count": 233,
+      "cumulative": 7175,
+      "interval": "6943-7175",
+      "row": 86
+    },
+    {
+      "score": 622,
+      "count": 268,
+      "cumulative": 7443,
+      "interval": "7176-7443",
+      "row": 87
+    },
+    {
+      "score": 621,
+      "count": 248,
+      "cumulative": 7691,
+      "interval": "7444-7691",
+      "row": 88
+    },
+    {
+      "score": 620,
+      "count": 244,
+      "cumulative": 7935,
+      "interval": "7692-7935",
+      "row": 89
+    },
+    {
+      "score": 619,
+      "count": 234,
+      "cumulative": 8169,
+      "interval": "7936-8169",
+      "row": 90
+    },
+    {
+      "score": 618,
+      "count": 270,
+      "cumulative": 8439,
+      "interval": "8170-8439",
+      "row": 91
+    },
+    {
+      "score": 617,
+      "count": 242,
+      "cumulative": 8681,
+      "interval": "8440-8681",
+      "row": 92
+    },
+    {
+      "score": 616,
+      "count": 247,
+      "cumulative": 8928,
+      "interval": "8682-8928",
+      "row": 93
+    },
+    {
+      "score": 615,
+      "count": 252,
+      "cumulative": 9180,
+      "interval": "8929-9180",
+      "row": 94
+    },
+    {
+      "score": 614,
+      "count": 263,
+      "cumulative": 9443,
+      "interval": "9181-9443",
+      "row": 95
+    },
+    {
+      "score": 613,
+      "count": 285,
+      "cumulative": 9728,
+      "interval": "9444-9728",
+      "row": 96
+    },
+    {
+      "score": 612,
+      "count": 280,
+      "cumulative": 10008,
+      "interval": "9729-10008",
+      "row": 97
+    },
+    {
+      "score": 611,
+      "count": 270,
+      "cumulative": 10278,
+      "interval": "10009-10278",
+      "row": 98
+    },
+    {
+      "score": 610,
+      "count": 309,
+      "cumulative": 10587,
+      "interval": "10279-10587",
+      "row": 99
+    },
+    {
+      "score": 609,
+      "count": 304,
+      "cumulative": 10891,
+      "interval": "10588-10891",
+      "row": 100
+    },
+    {
+      "score": 608,
+      "count": 275,
+      "cumulative": 11166,
+      "interval": "10892-11166",
+      "row": 101
+    },
+    {
+      "score": 607,
+      "count": 284,
+      "cumulative": 11450,
+      "interval": "11167-11450",
+      "row": 102
+    },
+    {
+      "score": 606,
+      "count": 292,
+      "cumulative": 11742,
+      "interval": "11451-11742",
+      "row": 103
+    },
+    {
+      "score": 605,
+      "count": 271,
+      "cumulative": 12013,
+      "interval": "11743-12013",
+      "row": 104
+    },
+    {
+      "score": 604,
+      "count": 319,
+      "cumulative": 12332,
+      "interval": "12014-12332",
+      "row": 105
+    },
+    {
+      "score": 603,
+      "count": 330,
+      "cumulative": 12662,
+      "interval": "12333-12662",
+      "row": 106
+    },
+    {
+      "score": 602,
+      "count": 297,
+      "cumulative": 12959,
+      "interval": "12663-12959",
+      "row": 107
+    },
+    {
+      "score": 601,
+      "count": 312,
+      "cumulative": 13271,
+      "interval": "12960-13271",
+      "row": 108
+    },
+    {
+      "score": 600,
+      "count": 330,
+      "cumulative": 13601,
+      "interval": "13272-13601",
+      "row": 109
+    },
+    {
+      "score": 599,
+      "count": 336,
+      "cumulative": 13937,
+      "interval": "13602-13937",
+      "row": 110
+    },
+    {
+      "score": 598,
+      "count": 320,
+      "cumulative": 14257,
+      "interval": "13938-14257",
+      "row": 111
+    },
+    {
+      "score": 597,
+      "count": 332,
+      "cumulative": 14589,
+      "interval": "14258-14589",
+      "row": 112
+    },
+    {
+      "score": 596,
+      "count": 331,
+      "cumulative": 14920,
+      "interval": "14590-14920",
+      "row": 113
+    },
+    {
+      "score": 595,
+      "count": 326,
+      "cumulative": 15246,
+      "interval": "14921-15246",
+      "row": 114
+    },
+    {
+      "score": 594,
+      "count": 299,
+      "cumulative": 15545,
+      "interval": "15247-15545",
+      "row": 115
+    },
+    {
+      "score": 593,
+      "count": 357,
+      "cumulative": 15902,
+      "interval": "15546-15902",
+      "row": 116
+    },
+    {
+      "score": 592,
+      "count": 380,
+      "cumulative": 16282,
+      "interval": "15903-16282",
+      "row": 117
+    },
+    {
+      "score": 591,
+      "count": 339,
+      "cumulative": 16621,
+      "interval": "16283-16621",
+      "row": 118
+    },
+    {
+      "score": 590,
+      "count": 349,
+      "cumulative": 16970,
+      "interval": "16622-16970",
+      "row": 119
+    },
+    {
+      "score": 589,
+      "count": 334,
+      "cumulative": 17304,
+      "interval": "16971-17304",
+      "row": 120
+    },
+    {
+      "score": 588,
+      "count": 349,
+      "cumulative": 17653,
+      "interval": "17305-17653",
+      "row": 121
+    },
+    {
+      "score": 587,
+      "count": 353,
+      "cumulative": 18006,
+      "interval": "17654-18006",
+      "row": 122
+    },
+    {
+      "score": 586,
+      "count": 364,
+      "cumulative": 18370,
+      "interval": "18007-18370",
+      "row": 123
+    },
+    {
+      "score": 585,
+      "count": 341,
+      "cumulative": 18711,
+      "interval": "18371-18711",
+      "row": 124
+    },
+    {
+      "score": 584,
+      "count": 363,
+      "cumulative": 19074,
+      "interval": "18712-19074",
+      "row": 125
+    },
+    {
+      "score": 583,
+      "count": 361,
+      "cumulative": 19435,
+      "interval": "19075-19435",
+      "row": 126
+    },
+    {
+      "score": 582,
+      "count": 369,
+      "cumulative": 19804,
+      "interval": "19436-19804",
+      "row": 127
+    },
+    {
+      "score": 581,
+      "count": 342,
+      "cumulative": 20146,
+      "interval": "19805-20146",
+      "row": 128
+    },
+    {
+      "score": 580,
+      "count": 395,
+      "cumulative": 20541,
+      "interval": "20147-20541",
+      "row": 129
+    },
+    {
+      "score": 579,
+      "count": 387,
+      "cumulative": 20928,
+      "interval": "20542-20928",
+      "row": 130
+    },
+    {
+      "score": 578,
+      "count": 401,
+      "cumulative": 21329,
+      "interval": "20929-21329",
+      "row": 131
+    },
+    {
+      "score": 577,
+      "count": 349,
+      "cumulative": 21678,
+      "interval": "21330-21678",
+      "row": 132
+    },
+    {
+      "score": 576,
+      "count": 379,
+      "cumulative": 22057,
+      "interval": "21679-22057",
+      "row": 133
+    },
+    {
+      "score": 575,
+      "count": 399,
+      "cumulative": 22456,
+      "interval": "22058-22456",
+      "row": 134
+    },
+    {
+      "score": 574,
+      "count": 364,
+      "cumulative": 22820,
+      "interval": "22457-22820",
+      "row": 135
+    },
+    {
+      "score": 573,
+      "count": 378,
+      "cumulative": 23198,
+      "interval": "22821-23198",
+      "row": 136
+    },
+    {
+      "score": 572,
+      "count": 400,
+      "cumulative": 23598,
+      "interval": "23199-23598",
+      "row": 137
+    },
+    {
+      "score": 571,
+      "count": 399,
+      "cumulative": 23997,
+      "interval": "23599-23997",
+      "row": 138
+    },
+    {
+      "score": 570,
+      "count": 396,
+      "cumulative": 24393,
+      "interval": "23998-24393",
+      "row": 139
+    },
+    {
+      "score": 569,
+      "count": 422,
+      "cumulative": 24815,
+      "interval": "24394-24815",
+      "row": 140
+    },
+    {
+      "score": 568,
+      "count": 389,
+      "cumulative": 25204,
+      "interval": "24816-25204",
+      "row": 141
+    },
+    {
+      "score": 567,
+      "count": 379,
+      "cumulative": 25583,
+      "interval": "25205-25583",
+      "row": 142
+    },
+    {
+      "score": 566,
+      "count": 390,
+      "cumulative": 25973,
+      "interval": "25584-25973",
+      "row": 143
+    },
+    {
+      "score": 565,
+      "count": 409,
+      "cumulative": 26382,
+      "interval": "25974-26382",
+      "row": 144
+    },
+    {
+      "score": 564,
+      "count": 390,
+      "cumulative": 26772,
+      "interval": "26383-26772",
+      "row": 145
+    },
+    {
+      "score": 563,
+      "count": 413,
+      "cumulative": 27185,
+      "interval": "26773-27185",
+      "row": 146
+    },
+    {
+      "score": 562,
+      "count": 417,
+      "cumulative": 27602,
+      "interval": "27186-27602",
+      "row": 147
+    },
+    {
+      "score": 561,
+      "count": 418,
+      "cumulative": 28020,
+      "interval": "27603-28020",
+      "row": 148
+    },
+    {
+      "score": 560,
+      "count": 387,
+      "cumulative": 28407,
+      "interval": "28021-28407",
+      "row": 149
+    },
+    {
+      "score": 559,
+      "count": 441,
+      "cumulative": 28848,
+      "interval": "28408-28848",
+      "row": 150
+    },
+    {
+      "score": 558,
+      "count": 410,
+      "cumulative": 29258,
+      "interval": "28849-29258",
+      "row": 151
+    },
+    {
+      "score": 557,
+      "count": 408,
+      "cumulative": 29666,
+      "interval": "29259-29666",
+      "row": 152
+    },
+    {
+      "score": 556,
+      "count": 452,
+      "cumulative": 30118,
+      "interval": "29667-30118",
+      "row": 153
+    },
+    {
+      "score": 555,
+      "count": 437,
+      "cumulative": 30555,
+      "interval": "30119-30555",
+      "row": 154
+    },
+    {
+      "score": 554,
+      "count": 458,
+      "cumulative": 31013,
+      "interval": "30556-31013",
+      "row": 155
+    },
+    {
+      "score": 553,
+      "count": 414,
+      "cumulative": 31427,
+      "interval": "31014-31427",
+      "row": 156
+    },
+    {
+      "score": 552,
+      "count": 461,
+      "cumulative": 31888,
+      "interval": "31428-31888",
+      "row": 157
+    },
+    {
+      "score": 551,
+      "count": 416,
+      "cumulative": 32304,
+      "interval": "31889-32304",
+      "row": 158
+    },
+    {
+      "score": 550,
+      "count": 442,
+      "cumulative": 32746,
+      "interval": "32305-32746",
+      "row": 159
+    },
+    {
+      "score": 549,
+      "count": 447,
+      "cumulative": 33193,
+      "interval": "32747-33193",
+      "row": 160
+    },
+    {
+      "score": 548,
+      "count": 459,
+      "cumulative": 33652,
+      "interval": "33194-33652",
+      "row": 161
+    },
+    {
+      "score": 547,
+      "count": 465,
+      "cumulative": 34117,
+      "interval": "33653-34117",
+      "row": 162
+    },
+    {
+      "score": 546,
+      "count": 450,
+      "cumulative": 34567,
+      "interval": "34118-34567",
+      "row": 163
+    },
+    {
+      "score": 545,
+      "count": 469,
+      "cumulative": 35036,
+      "interval": "34568-35036",
+      "row": 164
+    },
+    {
+      "score": 544,
+      "count": 488,
+      "cumulative": 35524,
+      "interval": "35037-35524",
+      "row": 165
+    },
+    {
+      "score": 543,
+      "count": 453,
+      "cumulative": 35977,
+      "interval": "35525-35977",
+      "row": 166
+    },
+    {
+      "score": 542,
+      "count": 444,
+      "cumulative": 36421,
+      "interval": "35978-36421",
+      "row": 167
+    },
+    {
+      "score": 541,
+      "count": 467,
+      "cumulative": 36888,
+      "interval": "36422-36888",
+      "row": 168
+    },
+    {
+      "score": 540,
+      "count": 432,
+      "cumulative": 37320,
+      "interval": "36889-37320",
+      "row": 169
+    },
+    {
+      "score": 539,
+      "count": 461,
+      "cumulative": 37781,
+      "interval": "37321-37781",
+      "row": 170
+    },
+    {
+      "score": 538,
+      "count": 475,
+      "cumulative": 38256,
+      "interval": "37782-38256",
+      "row": 171
+    },
+    {
+      "score": 537,
+      "count": 499,
+      "cumulative": 38755,
+      "interval": "38257-38755",
+      "row": 172
+    },
+    {
+      "score": 536,
+      "count": 471,
+      "cumulative": 39226,
+      "interval": "38756-39226",
+      "row": 173
+    },
+    {
+      "score": 535,
+      "count": 428,
+      "cumulative": 39654,
+      "interval": "39227-39654",
+      "row": 174
+    },
+    {
+      "score": 534,
+      "count": 474,
+      "cumulative": 40128,
+      "interval": "39655-40128",
+      "row": 175
+    },
+    {
+      "score": 533,
+      "count": 487,
+      "cumulative": 40615,
+      "interval": "40129-40615",
+      "row": 176
+    },
+    {
+      "score": 532,
+      "count": 459,
+      "cumulative": 41074,
+      "interval": "40616-41074",
+      "row": 177
+    },
+    {
+      "score": 531,
+      "count": 447,
+      "cumulative": 41521,
+      "interval": "41075-41521",
+      "row": 178
+    },
+    {
+      "score": 530,
+      "count": 476,
+      "cumulative": 41997,
+      "interval": "41522-41997",
+      "row": 179
+    },
+    {
+      "score": 529,
+      "count": 474,
+      "cumulative": 42471,
+      "interval": "41998-42471",
+      "row": 180
+    },
+    {
+      "score": 528,
+      "count": 427,
+      "cumulative": 42898,
+      "interval": "42472-42898",
+      "row": 181
+    },
+    {
+      "score": 527,
+      "count": 450,
+      "cumulative": 43348,
+      "interval": "42899-43348",
+      "row": 182
+    },
+    {
+      "score": 526,
+      "count": 456,
+      "cumulative": 43804,
+      "interval": "43349-43804",
+      "row": 183
+    },
+    {
+      "score": 525,
+      "count": 489,
+      "cumulative": 44293,
+      "interval": "43805-44293",
+      "row": 184
+    },
+    {
+      "score": 524,
+      "count": 515,
+      "cumulative": 44808,
+      "interval": "44294-44808",
+      "row": 185
+    },
+    {
+      "score": 523,
+      "count": 486,
+      "cumulative": 45294,
+      "interval": "44809-45294",
+      "row": 186
+    },
+    {
+      "score": 522,
+      "count": 470,
+      "cumulative": 45764,
+      "interval": "45295-45764",
+      "row": 187
+    },
+    {
+      "score": 521,
+      "count": 498,
+      "cumulative": 46262,
+      "interval": "45765-46262",
+      "row": 188
+    },
+    {
+      "score": 520,
+      "count": 494,
+      "cumulative": 46756,
+      "interval": "46263-46756",
+      "row": 189
+    },
+    {
+      "score": 519,
+      "count": 506,
+      "cumulative": 47262,
+      "interval": "46757-47262",
+      "row": 190
+    },
+    {
+      "score": 518,
+      "count": 472,
+      "cumulative": 47734,
+      "interval": "47263-47734",
+      "row": 191
+    },
+    {
+      "score": 517,
+      "count": 459,
+      "cumulative": 48193,
+      "interval": "47735-48193",
+      "row": 192
+    },
+    {
+      "score": 516,
+      "count": 463,
+      "cumulative": 48656,
+      "interval": "48194-48656",
+      "row": 193
+    },
+    {
+      "score": 515,
+      "count": 500,
+      "cumulative": 49156,
+      "interval": "48657-49156",
+      "row": 194
+    },
+    {
+      "score": 514,
+      "count": 508,
+      "cumulative": 49664,
+      "interval": "49157-49664",
+      "row": 195
+    },
+    {
+      "score": 513,
+      "count": 485,
+      "cumulative": 50149,
+      "interval": "49665-50149",
+      "row": 196
+    },
+    {
+      "score": 512,
+      "count": 493,
+      "cumulative": 50642,
+      "interval": "50150-50642",
+      "row": 197
+    },
+    {
+      "score": 511,
+      "count": 490,
+      "cumulative": 51132,
+      "interval": "50643-51132",
+      "row": 198
+    },
+    {
+      "score": 510,
+      "count": 526,
+      "cumulative": 51658,
+      "interval": "51133-51658",
+      "row": 199
+    },
+    {
+      "score": 509,
+      "count": 477,
+      "cumulative": 52135,
+      "interval": "51659-52135",
+      "row": 200
+    },
+    {
+      "score": 508,
+      "count": 472,
+      "cumulative": 52607,
+      "interval": "52136-52607",
+      "row": 201
+    },
+    {
+      "score": 507,
+      "count": 480,
+      "cumulative": 53087,
+      "interval": "52608-53087",
+      "row": 202
+    },
+    {
+      "score": 506,
+      "count": 497,
+      "cumulative": 53584,
+      "interval": "53088-53584",
+      "row": 203
+    },
+    {
+      "score": 505,
+      "count": 490,
+      "cumulative": 54074,
+      "interval": "53585-54074",
+      "row": 204
+    },
+    {
+      "score": 504,
+      "count": 449,
+      "cumulative": 54523,
+      "interval": "54075-54523",
+      "row": 205
+    },
+    {
+      "score": 503,
+      "count": 523,
+      "cumulative": 55046,
+      "interval": "54524-55046",
+      "row": 206
+    },
+    {
+      "score": 502,
+      "count": 512,
+      "cumulative": 55558,
+      "interval": "55047-55558",
+      "row": 207
+    },
+    {
+      "score": 501,
+      "count": 499,
+      "cumulative": 56057,
+      "interval": "55559-56057",
+      "row": 208
+    },
+    {
+      "score": 500,
+      "count": 491,
+      "cumulative": 56548,
+      "interval": "56058-56548",
+      "row": 209
+    },
+    {
+      "score": 499,
+      "count": 498,
+      "cumulative": 57046,
+      "interval": "56549-57046",
+      "row": 210
+    },
+    {
+      "score": 498,
+      "count": 517,
+      "cumulative": 57563,
+      "interval": "57047-57563",
+      "row": 211
+    },
+    {
+      "score": 497,
+      "count": 481,
+      "cumulative": 58044,
+      "interval": "57564-58044",
+      "row": 212
+    },
+    {
+      "score": 496,
+      "count": 492,
+      "cumulative": 58536,
+      "interval": "58045-58536",
+      "row": 213
+    },
+    {
+      "score": 495,
+      "count": 480,
+      "cumulative": 59016,
+      "interval": "58537-59016",
+      "row": 214
+    },
+    {
+      "score": 494,
+      "count": 505,
+      "cumulative": 59521,
+      "interval": "59017-59521",
+      "row": 215
+    },
+    {
+      "score": 493,
+      "count": 513,
+      "cumulative": 60034,
+      "interval": "59522-60034",
+      "row": 216
+    },
+    {
+      "score": 492,
+      "count": 518,
+      "cumulative": 60552,
+      "interval": "60035-60552",
+      "row": 217
+    },
+    {
+      "score": 491,
+      "count": 498,
+      "cumulative": 61050,
+      "interval": "60553-61050",
+      "row": 218
+    },
+    {
+      "score": 490,
+      "count": 495,
+      "cumulative": 61545,
+      "interval": "61051-61545",
+      "row": 219
+    },
+    {
+      "score": 489,
+      "count": 513,
+      "cumulative": 62058,
+      "interval": "61546-62058",
+      "row": 220
+    },
+    {
+      "score": 488,
+      "count": 497,
+      "cumulative": 62555,
+      "interval": "62059-62555",
+      "row": 221
+    },
+    {
+      "score": 487,
+      "count": 486,
+      "cumulative": 63041,
+      "interval": "62556-63041",
+      "row": 222
+    },
+    {
+      "score": 486,
+      "count": 465,
+      "cumulative": 63506,
+      "interval": "63042-63506",
+      "row": 223
+    },
+    {
+      "score": 485,
+      "count": 505,
+      "cumulative": 64011,
+      "interval": "63507-64011",
+      "row": 224
+    },
+    {
+      "score": 484,
+      "count": 517,
+      "cumulative": 64528,
+      "interval": "64012-64528",
+      "row": 225
+    },
+    {
+      "score": 483,
+      "count": 490,
+      "cumulative": 65018,
+      "interval": "64529-65018",
+      "row": 226
+    },
+    {
+      "score": 482,
+      "count": 514,
+      "cumulative": 65532,
+      "interval": "65019-65532",
+      "row": 227
+    },
+    {
+      "score": 481,
+      "count": 514,
+      "cumulative": 66046,
+      "interval": "65533-66046",
+      "row": 228
+    },
+    {
+      "score": 480,
+      "count": 520,
+      "cumulative": 66566,
+      "interval": "66047-66566",
+      "row": 229
+    },
+    {
+      "score": 479,
+      "count": 476,
+      "cumulative": 67042,
+      "interval": "66567-67042",
+      "row": 230
+    },
+    {
+      "score": 478,
+      "count": 508,
+      "cumulative": 67550,
+      "interval": "67043-67550",
+      "row": 231
+    },
+    {
+      "score": 477,
+      "count": 496,
+      "cumulative": 68046,
+      "interval": "67551-68046",
+      "row": 232
+    },
+    {
+      "score": 476,
+      "count": 543,
+      "cumulative": 68589,
+      "interval": "68047-68589",
+      "row": 233
+    },
+    {
+      "score": 475,
+      "count": 501,
+      "cumulative": 69090,
+      "interval": "68590-69090",
+      "row": 234
+    },
+    {
+      "score": 474,
+      "count": 475,
+      "cumulative": 69565,
+      "interval": "69091-69565",
+      "row": 235
+    },
+    {
+      "score": 473,
+      "count": 489,
+      "cumulative": 70054,
+      "interval": "69566-70054",
+      "row": 236
+    },
+    {
+      "score": 472,
+      "count": 498,
+      "cumulative": 70552,
+      "interval": "70055-70552",
+      "row": 237
+    },
+    {
+      "score": 471,
+      "count": 515,
+      "cumulative": 71067,
+      "interval": "70553-71067",
+      "row": 238
+    },
+    {
+      "score": 470,
+      "count": 519,
+      "cumulative": 71586,
+      "interval": "71068-71586",
+      "row": 239
+    },
+    {
+      "score": 469,
+      "count": 502,
+      "cumulative": 72088,
+      "interval": "71587-72088",
+      "row": 240
+    },
+    {
+      "score": 468,
+      "count": 551,
+      "cumulative": 72639,
+      "interval": "72089-72639",
+      "row": 241
+    },
+    {
+      "score": 467,
+      "count": 545,
+      "cumulative": 73184,
+      "interval": "72640-73184",
+      "row": 242
+    },
+    {
+      "score": 466,
+      "count": 520,
+      "cumulative": 73704,
+      "interval": "73185-73704",
+      "row": 243
+    },
+    {
+      "score": 465,
+      "count": 490,
+      "cumulative": 74194,
+      "interval": "73705-74194",
+      "row": 244
+    },
+    {
+      "score": 464,
+      "count": 505,
+      "cumulative": 74699,
+      "interval": "74195-74699",
+      "row": 245
+    },
+    {
+      "score": 463,
+      "count": 508,
+      "cumulative": 75207,
+      "interval": "74700-75207",
+      "row": 246
+    },
+    {
+      "score": 462,
+      "count": 479,
+      "cumulative": 75686,
+      "interval": "75208-75686",
+      "row": 247
+    },
+    {
+      "score": 461,
+      "count": 511,
+      "cumulative": 76197,
+      "interval": "75687-76197",
+      "row": 248
+    },
+    {
+      "score": 460,
+      "count": 542,
+      "cumulative": 76739,
+      "interval": "76198-76739",
+      "row": 249
+    },
+    {
+      "score": 459,
+      "count": 465,
+      "cumulative": 77204,
+      "interval": "76740-77204",
+      "row": 250
+    },
+    {
+      "score": 458,
+      "count": 534,
+      "cumulative": 77738,
+      "interval": "77205-77738",
+      "row": 251
+    },
+    {
+      "score": 457,
+      "count": 544,
+      "cumulative": 78282,
+      "interval": "77739-78282",
+      "row": 252
+    },
+    {
+      "score": 456,
+      "count": 506,
+      "cumulative": 78788,
+      "interval": "78283-78788",
+      "row": 253
+    },
+    {
+      "score": 455,
+      "count": 517,
+      "cumulative": 79305,
+      "interval": "78789-79305",
+      "row": 254
+    },
+    {
+      "score": 454,
+      "count": 488,
+      "cumulative": 79793,
+      "interval": "79306-79793",
+      "row": 255
+    },
+    {
+      "score": 453,
+      "count": 470,
+      "cumulative": 80263,
+      "interval": "79794-80263",
+      "row": 256
+    },
+    {
+      "score": 452,
+      "count": 507,
+      "cumulative": 80770,
+      "interval": "80264-80770",
+      "row": 257
+    },
+    {
+      "score": 451,
+      "count": 512,
+      "cumulative": 81282,
+      "interval": "80771-81282",
+      "row": 258
+    },
+    {
+      "score": 450,
+      "count": 503,
+      "cumulative": 81785,
+      "interval": "81283-81785",
+      "row": 259
+    },
+    {
+      "score": 449,
+      "count": 498,
+      "cumulative": 82283,
+      "interval": "81786-82283",
+      "row": 260
+    },
+    {
+      "score": 448,
+      "count": 480,
+      "cumulative": 82763,
+      "interval": "82284-82763",
+      "row": 261
+    },
+    {
+      "score": 447,
+      "count": 503,
+      "cumulative": 83266,
+      "interval": "82764-83266",
+      "row": 262
+    },
+    {
+      "score": 446,
+      "count": 479,
+      "cumulative": 83745,
+      "interval": "83267-83745",
+      "row": 263
+    },
+    {
+      "score": 445,
+      "count": 529,
+      "cumulative": 84274,
+      "interval": "83746-84274",
+      "row": 264
+    },
+    {
+      "score": 444,
+      "count": 486,
+      "cumulative": 84760,
+      "interval": "84275-84760",
+      "row": 265
+    },
+    {
+      "score": 443,
+      "count": 483,
+      "cumulative": 85243,
+      "interval": "84761-85243",
+      "row": 266
+    },
+    {
+      "score": 442,
+      "count": 476,
+      "cumulative": 85719,
+      "interval": "85244-85719",
+      "row": 267
+    },
+    {
+      "score": 441,
+      "count": 537,
+      "cumulative": 86256,
+      "interval": "85720-86256",
+      "row": 268
+    },
+    {
+      "score": 440,
+      "count": 496,
+      "cumulative": 86752,
+      "interval": "86257-86752",
+      "row": 269
+    },
+    {
+      "score": 439,
+      "count": 479,
+      "cumulative": 87231,
+      "interval": "86753-87231",
+      "row": 270
+    },
+    {
+      "score": 438,
+      "count": 455,
+      "cumulative": 87686,
+      "interval": "87232-87686",
+      "row": 271
+    },
+    {
+      "score": 437,
+      "count": 454,
+      "cumulative": 88140,
+      "interval": "87687-88140",
+      "row": 272
+    },
+    {
+      "score": 436,
+      "count": 458,
+      "cumulative": 88598,
+      "interval": "88141-88598",
+      "row": 273
+    },
+    {
+      "score": 435,
+      "count": 464,
+      "cumulative": 89062,
+      "interval": "88599-89062",
+      "row": 274
+    },
+    {
+      "score": 434,
+      "count": 503,
+      "cumulative": 89565,
+      "interval": "89063-89565",
+      "row": 275
+    },
+    {
+      "score": 433,
+      "count": 497,
+      "cumulative": 90062,
+      "interval": "89566-90062",
+      "row": 276
+    },
+    {
+      "score": 432,
+      "count": 454,
+      "cumulative": 90516,
+      "interval": "90063-90516",
+      "row": 277
+    },
+    {
+      "score": 431,
+      "count": 493,
+      "cumulative": 91009,
+      "interval": "90517-91009",
+      "row": 278
+    },
+    {
+      "score": 430,
+      "count": 529,
+      "cumulative": 91538,
+      "interval": "91010-91538",
+      "row": 279
+    },
+    {
+      "score": 429,
+      "count": 471,
+      "cumulative": 92009,
+      "interval": "91539-92009",
+      "row": 280
+    },
+    {
+      "score": 428,
+      "count": 475,
+      "cumulative": 92484,
+      "interval": "92010-92484",
+      "row": 281
+    },
+    {
+      "score": 427,
+      "count": 467,
+      "cumulative": 92951,
+      "interval": "92485-92951",
+      "row": 282
+    },
+    {
+      "score": 426,
+      "count": 484,
+      "cumulative": 93435,
+      "interval": "92952-93435",
+      "row": 283
+    },
+    {
+      "score": 425,
+      "count": 436,
+      "cumulative": 93871,
+      "interval": "93436-93871",
+      "row": 284
+    },
+    {
+      "score": 424,
+      "count": 460,
+      "cumulative": 94331,
+      "interval": "93872-94331",
+      "row": 285
+    },
+    {
+      "score": 423,
+      "count": 461,
+      "cumulative": 94792,
+      "interval": "94332-94792",
+      "row": 286
+    },
+    {
+      "score": 422,
+      "count": 476,
+      "cumulative": 95268,
+      "interval": "94793-95268",
+      "row": 287
+    },
+    {
+      "score": 421,
+      "count": 441,
+      "cumulative": 95709,
+      "interval": "95269-95709",
+      "row": 288
+    },
+    {
+      "score": 420,
+      "count": 451,
+      "cumulative": 96160,
+      "interval": "95710-96160",
+      "row": 289
+    },
+    {
+      "score": 419,
+      "count": 439,
+      "cumulative": 96599,
+      "interval": "96161-96599",
+      "row": 290
+    },
+    {
+      "score": 418,
+      "count": 468,
+      "cumulative": 97067,
+      "interval": "96600-97067",
+      "row": 291
+    },
+    {
+      "score": 417,
+      "count": 470,
+      "cumulative": 97537,
+      "interval": "97068-97537",
+      "row": 292
+    },
+    {
+      "score": 416,
+      "count": 449,
+      "cumulative": 97986,
+      "interval": "97538-97986",
+      "row": 293
+    },
+    {
+      "score": 415,
+      "count": 485,
+      "cumulative": 98471,
+      "interval": "97987-98471",
+      "row": 294
+    },
+    {
+      "score": 414,
+      "count": 409,
+      "cumulative": 98880,
+      "interval": "98472-98880",
+      "row": 295
+    },
+    {
+      "score": 413,
+      "count": 457,
+      "cumulative": 99337,
+      "interval": "98881-99337",
+      "row": 296
+    },
+    {
+      "score": 412,
+      "count": 432,
+      "cumulative": 99769,
+      "interval": "99338-99769",
+      "row": 297
+    },
+    {
+      "score": 411,
+      "count": 459,
+      "cumulative": 100228,
+      "interval": "99770-100228",
+      "row": 298
+    },
+    {
+      "score": 410,
+      "count": 459,
+      "cumulative": 100687,
+      "interval": "100229-100687",
+      "row": 299
+    },
+    {
+      "score": 409,
+      "count": 418,
+      "cumulative": 101105,
+      "interval": "100688-101105",
+      "row": 300
+    },
+    {
+      "score": 408,
+      "count": 461,
+      "cumulative": 101566,
+      "interval": "101106-101566",
+      "row": 301
+    },
+    {
+      "score": 407,
+      "count": 438,
+      "cumulative": 102004,
+      "interval": "101567-102004",
+      "row": 302
+    },
+    {
+      "score": 406,
+      "count": 416,
+      "cumulative": 102420,
+      "interval": "102005-102420",
+      "row": 303
+    },
+    {
+      "score": 405,
+      "count": 442,
+      "cumulative": 102862,
+      "interval": "102421-102862",
+      "row": 304
+    },
+    {
+      "score": 404,
+      "count": 461,
+      "cumulative": 103323,
+      "interval": "102863-103323",
+      "row": 305
+    },
+    {
+      "score": 403,
+      "count": 424,
+      "cumulative": 103747,
+      "interval": "103324-103747",
+      "row": 306
+    },
+    {
+      "score": 402,
+      "count": 438,
+      "cumulative": 104185,
+      "interval": "103748-104185",
+      "row": 307
+    },
+    {
+      "score": 401,
+      "count": 417,
+      "cumulative": 104602,
+      "interval": "104186-104602",
+      "row": 308
+    },
+    {
+      "score": 400,
+      "count": 456,
+      "cumulative": 105058,
+      "interval": "104603-105058",
+      "row": 309
+    },
+    {
+      "score": 399,
+      "count": 443,
+      "cumulative": 105501,
+      "interval": "105059-105501",
+      "row": 310
+    },
+    {
+      "score": 398,
+      "count": 404,
+      "cumulative": 105905,
+      "interval": "105502-105905",
+      "row": 311
+    },
+    {
+      "score": 397,
+      "count": 391,
+      "cumulative": 106296,
+      "interval": "105906-106296",
+      "row": 312
+    },
+    {
+      "score": 396,
+      "count": 435,
+      "cumulative": 106731,
+      "interval": "106297-106731",
+      "row": 313
+    },
+    {
+      "score": 395,
+      "count": 428,
+      "cumulative": 107159,
+      "interval": "106732-107159",
+      "row": 314
+    },
+    {
+      "score": 394,
+      "count": 416,
+      "cumulative": 107575,
+      "interval": "107160-107575",
+      "row": 315
+    },
+    {
+      "score": 393,
+      "count": 453,
+      "cumulative": 108028,
+      "interval": "107576-108028",
+      "row": 316
+    },
+    {
+      "score": 392,
+      "count": 388,
+      "cumulative": 108416,
+      "interval": "108029-108416",
+      "row": 317
+    },
+    {
+      "score": 391,
+      "count": 417,
+      "cumulative": 108833,
+      "interval": "108417-108833",
+      "row": 318
+    },
+    {
+      "score": 390,
+      "count": 422,
+      "cumulative": 109255,
+      "interval": "108834-109255",
+      "row": 319
+    },
+    {
+      "score": 389,
+      "count": 407,
+      "cumulative": 109662,
+      "interval": "109256-109662",
+      "row": 320
+    },
+    {
+      "score": 388,
+      "count": 392,
+      "cumulative": 110054,
+      "interval": "109663-110054",
+      "row": 321
+    },
+    {
+      "score": 387,
+      "count": 389,
+      "cumulative": 110443,
+      "interval": "110055-110443",
+      "row": 322
+    },
+    {
+      "score": 386,
+      "count": 402,
+      "cumulative": 110845,
+      "interval": "110444-110845",
+      "row": 323
+    },
+    {
+      "score": 385,
+      "count": 373,
+      "cumulative": 111218,
+      "interval": "110846-111218",
+      "row": 324
+    },
+    {
+      "score": 384,
+      "count": 373,
+      "cumulative": 111591,
+      "interval": "111219-111591",
+      "row": 325
+    },
+    {
+      "score": 383,
+      "count": 367,
+      "cumulative": 111958,
+      "interval": "111592-111958",
+      "row": 326
+    },
+    {
+      "score": 382,
+      "count": 420,
+      "cumulative": 112378,
+      "interval": "111959-112378",
+      "row": 327
+    },
+    {
+      "score": 381,
+      "count": 387,
+      "cumulative": 112765,
+      "interval": "112379-112765",
+      "row": 328
+    },
+    {
+      "score": 380,
+      "count": 399,
+      "cumulative": 113164,
+      "interval": "112766-113164",
+      "row": 329
+    },
+    {
+      "score": 379,
+      "count": 386,
+      "cumulative": 113550,
+      "interval": "113165-113550",
+      "row": 330
+    },
+    {
+      "score": 378,
+      "count": 398,
+      "cumulative": 113948,
+      "interval": "113551-113948",
+      "row": 331
+    },
+    {
+      "score": 377,
+      "count": 408,
+      "cumulative": 114356,
+      "interval": "113949-114356",
+      "row": 332
+    },
+    {
+      "score": 376,
+      "count": 397,
+      "cumulative": 114753,
+      "interval": "114357-114753",
+      "row": 333
+    },
+    {
+      "score": 375,
+      "count": 434,
+      "cumulative": 115187,
+      "interval": "114754-115187",
+      "row": 334
+    },
+    {
+      "score": 374,
+      "count": 361,
+      "cumulative": 115548,
+      "interval": "115188-115548",
+      "row": 335
+    },
+    {
+      "score": 373,
+      "count": 348,
+      "cumulative": 115896,
+      "interval": "115549-115896",
+      "row": 336
+    },
+    {
+      "score": 372,
+      "count": 367,
+      "cumulative": 116263,
+      "interval": "115897-116263",
+      "row": 337
+    },
+    {
+      "score": 371,
+      "count": 379,
+      "cumulative": 116642,
+      "interval": "116264-116642",
+      "row": 338
+    },
+    {
+      "score": 370,
+      "count": 399,
+      "cumulative": 117041,
+      "interval": "116643-117041",
+      "row": 339
+    },
+    {
+      "score": 369,
+      "count": 365,
+      "cumulative": 117406,
+      "interval": "117042-117406",
+      "row": 340
+    },
+    {
+      "score": 368,
+      "count": 351,
+      "cumulative": 117757,
+      "interval": "117407-117757",
+      "row": 341
+    },
+    {
+      "score": 367,
+      "count": 352,
+      "cumulative": 118109,
+      "interval": "117758-118109",
+      "row": 342
+    },
+    {
+      "score": 366,
+      "count": 329,
+      "cumulative": 118438,
+      "interval": "118110-118438",
+      "row": 343
+    },
+    {
+      "score": 365,
+      "count": 323,
+      "cumulative": 118761,
+      "interval": "118439-118761",
+      "row": 344
+    },
+    {
+      "score": 364,
+      "count": 337,
+      "cumulative": 119098,
+      "interval": "118762-119098",
+      "row": 345
+    },
+    {
+      "score": 363,
+      "count": 355,
+      "cumulative": 119453,
+      "interval": "119099-119453",
+      "row": 346
+    },
+    {
+      "score": 362,
+      "count": 371,
+      "cumulative": 119824,
+      "interval": "119454-119824",
+      "row": 347
+    },
+    {
+      "score": 361,
+      "count": 362,
+      "cumulative": 120186,
+      "interval": "119825-120186",
+      "row": 348
+    },
+    {
+      "score": 360,
+      "count": 316,
+      "cumulative": 120502,
+      "interval": "120187-120502",
+      "row": 349
+    },
+    {
+      "score": 359,
+      "count": 312,
+      "cumulative": 120814,
+      "interval": "120503-120814",
+      "row": 350
+    },
+    {
+      "score": 358,
+      "count": 315,
+      "cumulative": 121129,
+      "interval": "120815-121129",
+      "row": 351
+    },
+    {
+      "score": 357,
+      "count": 324,
+      "cumulative": 121453,
+      "interval": "121130-121453",
+      "row": 352
+    },
+    {
+      "score": 356,
+      "count": 307,
+      "cumulative": 121760,
+      "interval": "121454-121760",
+      "row": 353
+    },
+    {
+      "score": 355,
+      "count": 307,
+      "cumulative": 122067,
+      "interval": "121761-122067",
+      "row": 354
+    },
+    {
+      "score": 354,
+      "count": 320,
+      "cumulative": 122387,
+      "interval": "122068-122387",
+      "row": 355
+    },
+    {
+      "score": 353,
+      "count": 291,
+      "cumulative": 122678,
+      "interval": "122388-122678",
+      "row": 356
+    },
+    {
+      "score": 352,
+      "count": 313,
+      "cumulative": 122991,
+      "interval": "122679-122991",
+      "row": 357
+    },
+    {
+      "score": 351,
+      "count": 322,
+      "cumulative": 123313,
+      "interval": "122992-123313",
+      "row": 358
+    },
+    {
+      "score": 350,
+      "count": 285,
+      "cumulative": 123598,
+      "interval": "123314-123598",
+      "row": 359
+    },
+    {
+      "score": 349,
+      "count": 315,
+      "cumulative": 123913,
+      "interval": "123599-123913",
+      "row": 360
+    },
+    {
+      "score": 348,
+      "count": 314,
+      "cumulative": 124227,
+      "interval": "123914-124227",
+      "row": 361
+    },
+    {
+      "score": 347,
+      "count": 281,
+      "cumulative": 124508,
+      "interval": "124228-124508",
+      "row": 362
+    },
+    {
+      "score": 346,
+      "count": 286,
+      "cumulative": 124794,
+      "interval": "124509-124794",
+      "row": 363
+    },
+    {
+      "score": 345,
+      "count": 260,
+      "cumulative": 125054,
+      "interval": "124795-125054",
+      "row": 364
+    },
+    {
+      "score": 344,
+      "count": 281,
+      "cumulative": 125335,
+      "interval": "125055-125335",
+      "row": 365
+    },
+    {
+      "score": 343,
+      "count": 287,
+      "cumulative": 125622,
+      "interval": "125336-125622",
+      "row": 366
+    },
+    {
+      "score": 342,
+      "count": 291,
+      "cumulative": 125913,
+      "interval": "125623-125913",
+      "row": 367
+    },
+    {
+      "score": 341,
+      "count": 287,
+      "cumulative": 126200,
+      "interval": "125914-126200",
+      "row": 368
+    },
+    {
+      "score": 340,
+      "count": 275,
+      "cumulative": 126475,
+      "interval": "126201-126475",
+      "row": 369
+    },
+    {
+      "score": 339,
+      "count": 302,
+      "cumulative": 126777,
+      "interval": "126476-126777",
+      "row": 370
+    },
+    {
+      "score": 338,
+      "count": 262,
+      "cumulative": 127039,
+      "interval": "126778-127039",
+      "row": 371
+    },
+    {
+      "score": 337,
+      "count": 224,
+      "cumulative": 127263,
+      "interval": "127040-127263",
+      "row": 372
+    },
+    {
+      "score": 336,
+      "count": 274,
+      "cumulative": 127537,
+      "interval": "127264-127537",
+      "row": 373
+    },
+    {
+      "score": 335,
+      "count": 278,
+      "cumulative": 127815,
+      "interval": "127538-127815",
+      "row": 374
+    },
+    {
+      "score": 334,
+      "count": 249,
+      "cumulative": 128064,
+      "interval": "127816-128064",
+      "row": 375
+    },
+    {
+      "score": 333,
+      "count": 239,
+      "cumulative": 128303,
+      "interval": "128065-128303",
+      "row": 376
+    },
+    {
+      "score": 332,
+      "count": 255,
+      "cumulative": 128558,
+      "interval": "128304-128558",
+      "row": 377
+    },
+    {
+      "score": 331,
+      "count": 245,
+      "cumulative": 128803,
+      "interval": "128559-128803",
+      "row": 378
+    },
+    {
+      "score": 330,
+      "count": 270,
+      "cumulative": 129073,
+      "interval": "128804-129073",
+      "row": 379
+    },
+    {
+      "score": 329,
+      "count": 255,
+      "cumulative": 129328,
+      "interval": "129074-129328",
+      "row": 380
+    },
+    {
+      "score": 328,
+      "count": 246,
+      "cumulative": 129574,
+      "interval": "129329-129574",
+      "row": 381
+    },
+    {
+      "score": 327,
+      "count": 235,
+      "cumulative": 129809,
+      "interval": "129575-129809",
+      "row": 382
+    },
+    {
+      "score": 326,
+      "count": 253,
+      "cumulative": 130062,
+      "interval": "129810-130062",
+      "row": 383
+    },
+    {
+      "score": 325,
+      "count": 242,
+      "cumulative": 130304,
+      "interval": "130063-130304",
+      "row": 384
+    },
+    {
+      "score": 324,
+      "count": 195,
+      "cumulative": 130499,
+      "interval": "130305-130499",
+      "row": 385
+    },
+    {
+      "score": 323,
+      "count": 226,
+      "cumulative": 130725,
+      "interval": "130500-130725",
+      "row": 386
+    },
+    {
+      "score": 322,
+      "count": 246,
+      "cumulative": 130971,
+      "interval": "130726-130971",
+      "row": 387
+    },
+    {
+      "score": 321,
+      "count": 212,
+      "cumulative": 131183,
+      "interval": "130972-131183",
+      "row": 388
+    },
+    {
+      "score": 320,
+      "count": 240,
+      "cumulative": 131423,
+      "interval": "131184-131423",
+      "row": 389
+    },
+    {
+      "score": 319,
+      "count": 200,
+      "cumulative": 131623,
+      "interval": "131424-131623",
+      "row": 390
+    },
+    {
+      "score": 318,
+      "count": 223,
+      "cumulative": 131846,
+      "interval": "131624-131846",
+      "row": 391
+    },
+    {
+      "score": 317,
+      "count": 178,
+      "cumulative": 132024,
+      "interval": "131847-132024",
+      "row": 392
+    },
+    {
+      "score": 316,
+      "count": 212,
+      "cumulative": 132236,
+      "interval": "132025-132236",
+      "row": 393
+    },
+    {
+      "score": 315,
+      "count": 222,
+      "cumulative": 132458,
+      "interval": "132237-132458",
+      "row": 394
+    },
+    {
+      "score": 314,
+      "count": 190,
+      "cumulative": 132648,
+      "interval": "132459-132648",
+      "row": 395
+    },
+    {
+      "score": 313,
+      "count": 191,
+      "cumulative": 132839,
+      "interval": "132649-132839",
+      "row": 396
+    },
+    {
+      "score": 312,
+      "count": 181,
+      "cumulative": 133020,
+      "interval": "132840-133020",
+      "row": 397
+    },
+    {
+      "score": 311,
+      "count": 198,
+      "cumulative": 133218,
+      "interval": "133021-133218",
+      "row": 398
+    },
+    {
+      "score": 310,
+      "count": 176,
+      "cumulative": 133394,
+      "interval": "133219-133394",
+      "row": 399
+    },
+    {
+      "score": 309,
+      "count": 195,
+      "cumulative": 133589,
+      "interval": "133395-133589",
+      "row": 400
+    },
+    {
+      "score": 308,
+      "count": 173,
+      "cumulative": 133762,
+      "interval": "133590-133762",
+      "row": 401
+    },
+    {
+      "score": 307,
+      "count": 164,
+      "cumulative": 133926,
+      "interval": "133763-133926",
+      "row": 402
+    },
+    {
+      "score": 306,
+      "count": 169,
+      "cumulative": 134095,
+      "interval": "133927-134095",
+      "row": 403
+    },
+    {
+      "score": 305,
+      "count": 183,
+      "cumulative": 134278,
+      "interval": "134096-134278",
+      "row": 404
+    },
+    {
+      "score": 304,
+      "count": 172,
+      "cumulative": 134450,
+      "interval": "134279-134450",
+      "row": 405
+    },
+    {
+      "score": 303,
+      "count": 147,
+      "cumulative": 134597,
+      "interval": "134451-134597",
+      "row": 406
+    },
+    {
+      "score": 302,
+      "count": 171,
+      "cumulative": 134768,
+      "interval": "134598-134768",
+      "row": 407
+    },
+    {
+      "score": 301,
+      "count": 177,
+      "cumulative": 134945,
+      "interval": "134769-134945",
+      "row": 408
+    },
+    {
+      "score": 300,
+      "count": 152,
+      "cumulative": 135097,
+      "interval": "134946-135097",
+      "row": 409
+    },
+    {
+      "score": 299,
+      "count": 174,
+      "cumulative": 135271,
+      "interval": "135098-135271",
+      "row": 410
+    },
+    {
+      "score": 298,
+      "count": 142,
+      "cumulative": 135413,
+      "interval": "135272-135413",
+      "row": 411
+    },
+    {
+      "score": 297,
+      "count": 169,
+      "cumulative": 135582,
+      "interval": "135414-135582",
+      "row": 412
+    },
+    {
+      "score": 296,
+      "count": 167,
+      "cumulative": 135749,
+      "interval": "135583-135749",
+      "row": 413
+    },
+    {
+      "score": 295,
+      "count": 163,
+      "cumulative": 135912,
+      "interval": "135750-135912",
+      "row": 414
+    },
+    {
+      "score": 294,
+      "count": 171,
+      "cumulative": 136083,
+      "interval": "135913-136083",
+      "row": 415
+    },
+    {
+      "score": 293,
+      "count": 165,
+      "cumulative": 136248,
+      "interval": "136084-136248",
+      "row": 416
+    },
+    {
+      "score": 292,
+      "count": 144,
+      "cumulative": 136392,
+      "interval": "136249-136392",
+      "row": 417
+    },
+    {
+      "score": 291,
+      "count": 143,
+      "cumulative": 136535,
+      "interval": "136393-136535",
+      "row": 418
+    },
+    {
+      "score": 290,
+      "count": 158,
+      "cumulative": 136693,
+      "interval": "136536-136693",
+      "row": 419
+    },
+    {
+      "score": 289,
+      "count": 115,
+      "cumulative": 136808,
+      "interval": "136694-136808",
+      "row": 420
+    },
+    {
+      "score": 288,
+      "count": 138,
+      "cumulative": 136946,
+      "interval": "136809-136946",
+      "row": 421
+    },
+    {
+      "score": 287,
+      "count": 146,
+      "cumulative": 137092,
+      "interval": "136947-137092",
+      "row": 422
+    },
+    {
+      "score": 286,
+      "count": 155,
+      "cumulative": 137247,
+      "interval": "137093-137247",
+      "row": 423
+    },
+    {
+      "score": 285,
+      "count": 146,
+      "cumulative": 137393,
+      "interval": "137248-137393",
+      "row": 424
+    },
+    {
+      "score": 284,
+      "count": 128,
+      "cumulative": 137521,
+      "interval": "137394-137521",
+      "row": 425
+    },
+    {
+      "score": 283,
+      "count": 140,
+      "cumulative": 137661,
+      "interval": "137522-137661",
+      "row": 426
+    },
+    {
+      "score": 282,
+      "count": 112,
+      "cumulative": 137773,
+      "interval": "137662-137773",
+      "row": 427
+    },
+    {
+      "score": 281,
+      "count": 139,
+      "cumulative": 137912,
+      "interval": "137774-137912",
+      "row": 428
+    },
+    {
+      "score": 280,
+      "count": 123,
+      "cumulative": 138035,
+      "interval": "137913-138035",
+      "row": 429
+    },
+    {
+      "score": 279,
+      "count": 138,
+      "cumulative": 138173,
+      "interval": "138036-138173",
+      "row": 430
+    },
+    {
+      "score": 278,
+      "count": 124,
+      "cumulative": 138297,
+      "interval": "138174-138297",
+      "row": 431
+    },
+    {
+      "score": 277,
+      "count": 138,
+      "cumulative": 138435,
+      "interval": "138298-138435",
+      "row": 432
+    },
+    {
+      "score": 276,
+      "count": 124,
+      "cumulative": 138559,
+      "interval": "138436-138559",
+      "row": 433
+    },
+    {
+      "score": 275,
+      "count": 105,
+      "cumulative": 138664,
+      "interval": "138560-138664",
+      "row": 434
+    },
+    {
+      "score": 274,
+      "count": 130,
+      "cumulative": 138794,
+      "interval": "138665-138794",
+      "row": 435
+    },
+    {
+      "score": 273,
+      "count": 118,
+      "cumulative": 138912,
+      "interval": "138795-138912",
+      "row": 436
+    },
+    {
+      "score": 272,
+      "count": 120,
+      "cumulative": 139032,
+      "interval": "138913-139032",
+      "row": 437
+    },
+    {
+      "score": 271,
+      "count": 95,
+      "cumulative": 139127,
+      "interval": "139033-139127",
+      "row": 438
+    },
+    {
+      "score": 270,
+      "count": 111,
+      "cumulative": 139238,
+      "interval": "139128-139238",
+      "row": 439
+    },
+    {
+      "score": 269,
+      "count": 98,
+      "cumulative": 139336,
+      "interval": "139239-139336",
+      "row": 440
+    },
+    {
+      "score": 268,
+      "count": 72,
+      "cumulative": 139408,
+      "interval": "139337-139408",
+      "row": 441
+    },
+    {
+      "score": 267,
+      "count": 106,
+      "cumulative": 139514,
+      "interval": "139409-139514",
+      "row": 442
+    },
+    {
+      "score": 266,
+      "count": 123,
+      "cumulative": 139637,
+      "interval": "139515-139637",
+      "row": 443
+    },
+    {
+      "score": 265,
+      "count": 111,
+      "cumulative": 139748,
+      "interval": "139638-139748",
+      "row": 444
+    },
+    {
+      "score": 264,
+      "count": 88,
+      "cumulative": 139836,
+      "interval": "139749-139836",
+      "row": 445
+    },
+    {
+      "score": 263,
+      "count": 99,
+      "cumulative": 139935,
+      "interval": "139837-139935",
+      "row": 446
+    },
+    {
+      "score": 262,
+      "count": 100,
+      "cumulative": 140035,
+      "interval": "139936-140035",
+      "row": 447
+    },
+    {
+      "score": 261,
+      "count": 99,
+      "cumulative": 140134,
+      "interval": "140036-140134",
+      "row": 448
+    },
+    {
+      "score": 260,
+      "count": 103,
+      "cumulative": 140237,
+      "interval": "140135-140237",
+      "row": 449
+    },
+    {
+      "score": 259,
+      "count": 100,
+      "cumulative": 140337,
+      "interval": "140238-140337",
+      "row": 450
+    },
+    {
+      "score": 258,
+      "count": 69,
+      "cumulative": 140406,
+      "interval": "140338-140406",
+      "row": 451
+    },
+    {
+      "score": 257,
+      "count": 81,
+      "cumulative": 140487,
+      "interval": "140407-140487",
+      "row": 452
+    },
+    {
+      "score": 256,
+      "count": 83,
+      "cumulative": 140570,
+      "interval": "140488-140570",
+      "row": 453
+    },
+    {
+      "score": 255,
+      "count": 85,
+      "cumulative": 140655,
+      "interval": "140571-140655",
+      "row": 454
+    },
+    {
+      "score": 254,
+      "count": 87,
+      "cumulative": 140742,
+      "interval": "140656-140742",
+      "row": 455
+    },
+    {
+      "score": 253,
+      "count": 85,
+      "cumulative": 140827,
+      "interval": "140743-140827",
+      "row": 456
+    },
+    {
+      "score": 252,
+      "count": 62,
+      "cumulative": 140889,
+      "interval": "140828-140889",
+      "row": 457
+    },
+    {
+      "score": 251,
+      "count": 72,
+      "cumulative": 140961,
+      "interval": "140890-140961",
+      "row": 458
+    },
+    {
+      "score": 250,
+      "count": 74,
+      "cumulative": 141035,
+      "interval": "140962-141035",
+      "row": 459
+    },
+    {
+      "score": 249,
+      "count": 66,
+      "cumulative": 141101,
+      "interval": "141036-141101",
+      "row": 460
+    },
+    {
+      "score": 248,
+      "count": 77,
+      "cumulative": 141178,
+      "interval": "141102-141178",
+      "row": 461
+    },
+    {
+      "score": 247,
+      "count": 77,
+      "cumulative": 141255,
+      "interval": "141179-141255",
+      "row": 462
+    },
+    {
+      "score": 246,
+      "count": 48,
+      "cumulative": 141303,
+      "interval": "141256-141303",
+      "row": 463
+    },
+    {
+      "score": 245,
+      "count": 71,
+      "cumulative": 141374,
+      "interval": "141304-141374",
+      "row": 464
+    },
+    {
+      "score": 244,
+      "count": 60,
+      "cumulative": 141434,
+      "interval": "141375-141434",
+      "row": 465
+    },
+    {
+      "score": 243,
+      "count": 62,
+      "cumulative": 141496,
+      "interval": "141435-141496",
+      "row": 466
+    },
+    {
+      "score": 242,
+      "count": 56,
+      "cumulative": 141552,
+      "interval": "141497-141552",
+      "row": 467
+    },
+    {
+      "score": 241,
+      "count": 55,
+      "cumulative": 141607,
+      "interval": "141553-141607",
+      "row": 468
+    },
+    {
+      "score": 240,
+      "count": 51,
+      "cumulative": 141658,
+      "interval": "141608-141658",
+      "row": 469
+    },
+    {
+      "score": 239,
+      "count": 47,
+      "cumulative": 141705,
+      "interval": "141659-141705",
+      "row": 470
+    },
+    {
+      "score": 238,
+      "count": 54,
+      "cumulative": 141759,
+      "interval": "141706-141759",
+      "row": 471
+    },
+    {
+      "score": 237,
+      "count": 55,
+      "cumulative": 141814,
+      "interval": "141760-141814",
+      "row": 472
+    },
+    {
+      "score": 236,
+      "count": 49,
+      "cumulative": 141863,
+      "interval": "141815-141863",
+      "row": 473
+    },
+    {
+      "score": 235,
+      "count": 47,
+      "cumulative": 141910,
+      "interval": "141864-141910",
+      "row": 474
+    },
+    {
+      "score": 234,
+      "count": 54,
+      "cumulative": 141964,
+      "interval": "141911-141964",
+      "row": 475
+    },
+    {
+      "score": 233,
+      "count": 47,
+      "cumulative": 142011,
+      "interval": "141965-142011",
+      "row": 476
+    },
+    {
+      "score": 232,
+      "count": 38,
+      "cumulative": 142049,
+      "interval": "142012-142049",
+      "row": 477
+    },
+    {
+      "score": 231,
+      "count": 44,
+      "cumulative": 142093,
+      "interval": "142050-142093",
+      "row": 478
+    },
+    {
+      "score": 230,
+      "count": 47,
+      "cumulative": 142140,
+      "interval": "142094-142140",
+      "row": 479
+    },
+    {
+      "score": 229,
+      "count": 51,
+      "cumulative": 142191,
+      "interval": "142141-142191",
+      "row": 480
+    },
+    {
+      "score": 228,
+      "count": 48,
+      "cumulative": 142239,
+      "interval": "142192-142239",
+      "row": 481
+    },
+    {
+      "score": 227,
+      "count": 43,
+      "cumulative": 142282,
+      "interval": "142240-142282",
+      "row": 482
+    },
+    {
+      "score": 226,
+      "count": 41,
+      "cumulative": 142323,
+      "interval": "142283-142323",
+      "row": 483
+    },
+    {
+      "score": 225,
+      "count": 33,
+      "cumulative": 142356,
+      "interval": "142324-142356",
+      "row": 484
+    },
+    {
+      "score": 224,
+      "count": 54,
+      "cumulative": 142410,
+      "interval": "142357-142410",
+      "row": 485
+    },
+    {
+      "score": 223,
+      "count": 45,
+      "cumulative": 142455,
+      "interval": "142411-142455",
+      "row": 486
+    },
+    {
+      "score": 222,
+      "count": 37,
+      "cumulative": 142492,
+      "interval": "142456-142492",
+      "row": 487
+    },
+    {
+      "score": 221,
+      "count": 30,
+      "cumulative": 142522,
+      "interval": "142493-142522",
+      "row": 488
+    },
+    {
+      "score": 220,
+      "count": 31,
+      "cumulative": 142553,
+      "interval": "142523-142553",
+      "row": 489
+    },
+    {
+      "score": 219,
+      "count": 30,
+      "cumulative": 142583,
+      "interval": "142554-142583",
+      "row": 490
+    },
+    {
+      "score": 218,
+      "count": 27,
+      "cumulative": 142610,
+      "interval": "142584-142610",
+      "row": 491
+    },
+    {
+      "score": 217,
+      "count": 40,
+      "cumulative": 142650,
+      "interval": "142611-142650",
+      "row": 492
+    },
+    {
+      "score": 216,
+      "count": 34,
+      "cumulative": 142684,
+      "interval": "142651-142684",
+      "row": 493
+    },
+    {
+      "score": 215,
+      "count": 32,
+      "cumulative": 142716,
+      "interval": "142685-142716",
+      "row": 494
+    },
+    {
+      "score": 214,
+      "count": 34,
+      "cumulative": 142750,
+      "interval": "142717-142750",
+      "row": 495
+    },
+    {
+      "score": 213,
+      "count": 32,
+      "cumulative": 142782,
+      "interval": "142751-142782",
+      "row": 496
+    },
+    {
+      "score": 212,
+      "count": 25,
+      "cumulative": 142807,
+      "interval": "142783-142807",
+      "row": 497
+    },
+    {
+      "score": 211,
+      "count": 30,
+      "cumulative": 142837,
+      "interval": "142808-142837",
+      "row": 498
+    },
+    {
+      "score": 210,
+      "count": 19,
+      "cumulative": 142856,
+      "interval": "142838-142856",
+      "row": 499
+    },
+    {
+      "score": 209,
+      "count": 22,
+      "cumulative": 142878,
+      "interval": "142857-142878",
+      "row": 500
+    },
+    {
+      "score": 208,
+      "count": 23,
+      "cumulative": 142901,
+      "interval": "142879-142901",
+      "row": 501
+    },
+    {
+      "score": 207,
+      "count": 18,
+      "cumulative": 142919,
+      "interval": "142902-142919",
+      "row": 502
+    },
+    {
+      "score": 206,
+      "count": 18,
+      "cumulative": 142937,
+      "interval": "142920-142937",
+      "row": 503
+    },
+    {
+      "score": 205,
+      "count": 20,
+      "cumulative": 142957,
+      "interval": "142938-142957",
+      "row": 504
+    },
+    {
+      "score": 204,
+      "count": 19,
+      "cumulative": 142976,
+      "interval": "142958-142976",
+      "row": 505
+    },
+    {
+      "score": 203,
+      "count": 18,
+      "cumulative": 142994,
+      "interval": "142977-142994",
+      "row": 506
+    },
+    {
+      "score": 202,
+      "count": 10,
+      "cumulative": 143004,
+      "interval": "142995-143004",
+      "row": 507
+    },
+    {
+      "score": 201,
+      "count": 14,
+      "cumulative": 143018,
+      "interval": "143005-143018",
+      "row": 508
+    },
+    {
+      "score": 200,
+      "count": 14,
+      "cumulative": 143032,
+      "interval": "143019-143032",
+      "row": 509
+    },
+    {
+      "score": 199,
+      "count": 13,
+      "cumulative": 143045,
+      "interval": "143033-143045",
+      "row": 510
+    },
+    {
+      "score": 198,
+      "count": 9,
+      "cumulative": 143054,
+      "interval": "143046-143054",
+      "row": 511
+    },
+    {
+      "score": 197,
+      "count": 22,
+      "cumulative": 143076,
+      "interval": "143055-143076",
+      "row": 512
+    },
+    {
+      "score": 196,
+      "count": 15,
+      "cumulative": 143091,
+      "interval": "143077-143091",
+      "row": 513
+    },
+    {
+      "score": 195,
+      "count": 13,
+      "cumulative": 143104,
+      "interval": "143092-143104",
+      "row": 514
+    },
+    {
+      "score": 194,
+      "count": 12,
+      "cumulative": 143116,
+      "interval": "143105-143116",
+      "row": 515
+    },
+    {
+      "score": 193,
+      "count": 11,
+      "cumulative": 143127,
+      "interval": "143117-143127",
+      "row": 516
+    },
+    {
+      "score": 192,
+      "count": 4,
+      "cumulative": 143131,
+      "interval": "143128-143131",
+      "row": 517
+    },
+    {
+      "score": 191,
+      "count": 12,
+      "cumulative": 143143,
+      "interval": "143132-143143",
+      "row": 518
+    },
+    {
+      "score": 190,
+      "count": 14,
+      "cumulative": 143157,
+      "interval": "143144-143157",
+      "row": 519
+    },
+    {
+      "score": 189,
+      "count": 7,
+      "cumulative": 143164,
+      "interval": "143158-143164",
+      "row": 520
+    },
+    {
+      "score": 188,
+      "count": 9,
+      "cumulative": 143173,
+      "interval": "143165-143173",
+      "row": 521
+    },
+    {
+      "score": 187,
+      "count": 13,
+      "cumulative": 143186,
+      "interval": "143174-143186",
+      "row": 522
+    },
+    {
+      "score": 186,
+      "count": 9,
+      "cumulative": 143195,
+      "interval": "143187-143195",
+      "row": 523
+    },
+    {
+      "score": 185,
+      "count": 2,
+      "cumulative": 143197,
+      "interval": "143196-143197",
+      "row": 524
+    },
+    {
+      "score": 184,
+      "count": 13,
+      "cumulative": 143210,
+      "interval": "143198-143210",
+      "row": 525
+    },
+    {
+      "score": 183,
+      "count": 5,
+      "cumulative": 143215,
+      "interval": "143211-143215",
+      "row": 526
+    },
+    {
+      "score": 182,
+      "count": 5,
+      "cumulative": 143220,
+      "interval": "143216-143220",
+      "row": 527
+    },
+    {
+      "score": 181,
+      "count": 7,
+      "cumulative": 143227,
+      "interval": "143221-143227",
+      "row": 528
+    },
+    {
+      "score": 180,
+      "count": 5,
+      "cumulative": 143232,
+      "interval": "143228-143232",
+      "row": 529
+    },
+    {
+      "score": 179,
+      "count": 12,
+      "cumulative": 143244,
+      "interval": "143233-143244",
+      "row": 530
+    },
+    {
+      "score": 178,
+      "count": 6,
+      "cumulative": 143250,
+      "interval": "143245-143250",
+      "row": 531
+    },
+    {
+      "score": 177,
+      "count": 3,
+      "cumulative": 143253,
+      "interval": "143251-143253",
+      "row": 532
+    },
+    {
+      "score": 176,
+      "count": 11,
+      "cumulative": 143264,
+      "interval": "143254-143264",
+      "row": 533
+    },
+    {
+      "score": 175,
+      "count": 9,
+      "cumulative": 143273,
+      "interval": "143265-143273",
+      "row": 534
+    },
+    {
+      "score": 174,
+      "count": 9,
+      "cumulative": 143282,
+      "interval": "143274-143282",
+      "row": 535
+    },
+    {
+      "score": 173,
+      "count": 2,
+      "cumulative": 143284,
+      "interval": "143283-143284",
+      "row": 536
+    },
+    {
+      "score": 172,
+      "count": 4,
+      "cumulative": 143288,
+      "interval": "143285-143288",
+      "row": 537
+    },
+    {
+      "score": 171,
+      "count": 5,
+      "cumulative": 143293,
+      "interval": "143289-143293",
+      "row": 538
+    },
+    {
+      "score": 170,
+      "count": 7,
+      "cumulative": 143300,
+      "interval": "143294-143300",
+      "row": 539
+    },
+    {
+      "score": 169,
+      "count": 6,
+      "cumulative": 143306,
+      "interval": "143301-143306",
+      "row": 540
+    },
+    {
+      "score": 168,
+      "count": 6,
+      "cumulative": 143312,
+      "interval": "143307-143312",
+      "row": 541
+    },
+    {
+      "score": 167,
+      "count": 10,
+      "cumulative": 143322,
+      "interval": "143313-143322",
+      "row": 542
+    },
+    {
+      "score": 166,
+      "count": 4,
+      "cumulative": 143326,
+      "interval": "143323-143326",
+      "row": 543
+    },
+    {
+      "score": 165,
+      "count": 5,
+      "cumulative": 143331,
+      "interval": "143327-143331",
+      "row": 544
+    },
+    {
+      "score": 164,
+      "count": 4,
+      "cumulative": 143335,
+      "interval": "143332-143335",
+      "row": 545
+    },
+    {
+      "score": 163,
+      "count": 4,
+      "cumulative": 143339,
+      "interval": "143336-143339",
+      "row": 546
+    },
+    {
+      "score": 162,
+      "count": 3,
+      "cumulative": 143342,
+      "interval": "143340-143342",
+      "row": 547
+    },
+    {
+      "score": 161,
+      "count": 5,
+      "cumulative": 143347,
+      "interval": "143343-143347",
+      "row": 548
+    },
+    {
+      "score": 160,
+      "count": 2,
+      "cumulative": 143349,
+      "interval": "143348-143349",
+      "row": 549
+    },
+    {
+      "score": 159,
+      "count": 1,
+      "cumulative": 143350,
+      "interval": "143350-143350",
+      "row": 550
+    },
+    {
+      "score": 158,
+      "count": 2,
+      "cumulative": 143352,
+      "interval": "143351-143352",
+      "row": 551
+    },
+    {
+      "score": 157,
+      "count": 2,
+      "cumulative": 143354,
+      "interval": "143353-143354",
+      "row": 552
+    },
+    {
+      "score": 156,
+      "count": 1,
+      "cumulative": 143355,
+      "interval": "143355-143355",
+      "row": 553
+    },
+    {
+      "score": 155,
+      "count": 4,
+      "cumulative": 143359,
+      "interval": "143356-143359",
+      "row": 554
+    },
+    {
+      "score": 154,
+      "count": 2,
+      "cumulative": 143361,
+      "interval": "143360-143361",
+      "row": 555
+    },
+    {
+      "score": 153,
+      "count": 0,
+      "cumulative": 143361,
+      "interval": "143361-143361",
+      "row": 556
+    },
+    {
+      "score": 152,
+      "count": 2,
+      "cumulative": 143363,
+      "interval": "143362-143363",
+      "row": 557
+    },
+    {
+      "score": 151,
+      "count": 3,
+      "cumulative": 143366,
+      "interval": "143364-143366",
+      "row": 558
+    },
+    {
+      "score": 150,
+      "count": 2,
+      "cumulative": 143368,
+      "interval": "143367-143368",
+      "row": 559
+    }
+  ],
+  "provenance": {
+    "sourceDirectory": "D:\\BaiduNetdiskDownload\\06、辽宁-2026志愿填报资料【先保存才能用】\\06、辽宁-2026志愿填报资料【永久更新】\\2、辽宁录取录取22-25【持续更新】",
+    "recordsFile": "22-25年全国高校在辽宁的专业录取分数.xlsx",
+    "planFile": "22-25年全国高校在辽宁的招生计划.xlsx",
+    "recordSha256": "262593ffcb22e1e3f24e66024b53a675c2547f729098b204ae25098415afc9b3",
+    "planSha256": "228b8f4b28eb5b0130c477c0a9fb5c3cb3909fde189294e219660dec44775c14",
+    "sheet": "Sheet1",
+    "status": "用户提供的本地资料，尚未完成官方核验；历史可比性及可用时间未核验。",
+    "sampleCount": 24
+  }
+}

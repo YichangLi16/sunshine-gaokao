@@ -1,0 +1,5 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const folder=path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1'));
+const sources=[['sylu','https://www.sylu.edu.cn/'],['lntu','https://pic.lntu.edu.cn/tp/2.htm'],['sjzu','https://www.sjzu.edu.cn/'],['synu','https://www.synu.edu.cn/807/listm.htm'],['djtu','https://www.djtu.edu.cn/'],['lnu-more','https://hqgzc.lnu.edu.cn/dwjs/xyfg.htm']];
+await Promise.all(sources.map(async([id,url])=>{try{const response=await fetch(url,{signal:AbortSignal.timeout(18000)});const s=await response.text();await fs.writeFile(path.join(folder,`campus-${id}.html`),s);const imgs=[...s.matchAll(/<img\b[^>]*>/gi)].map(x=>x[0].match(/(?:src|data-src)=["']([^"']+)/i)?.[1]).filter(Boolean);const links=[...s.matchAll(/<a\b[^>]*>[\s\S]*?<\/a>/gi)].filter(x=>/校园|风光|风景|映像|航拍|秋|春/.test(x[0])).map(x=>({href:x[0].match(/href=["']([^"']+)/i)?.[1],text:x[0].replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim().slice(0,50)}));console.log(JSON.stringify({id,url,status:response.status,images:imgs.slice(0,15),links:links.slice(0,12)}));}catch(e){console.log(JSON.stringify({id,error:e.message}));}}));

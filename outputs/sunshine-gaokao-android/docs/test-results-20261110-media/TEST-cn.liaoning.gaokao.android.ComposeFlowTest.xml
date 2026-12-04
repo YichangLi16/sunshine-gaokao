@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cn.liaoning.gaokao.android.ComposeFlowTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-10T05:28:07" hostname="LAPTOP-RLV1GBG9" time="6.066">
+  <properties/>
+  <testcase name="currentPlacementShowsIntervalAndKeepsHistoricalSelection" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="4.482"/>
+  <testcase name="historyShowsActualYearsAndSupportsSelection" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.127"/>
+  <testcase name="deletionNeedsExplicitConfirmation" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.825"/>
+  <testcase name="otherYearPlacementDoesNotEnterCurrentChart" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.069"/>
+  <testcase name="scoreOnlyPlacementDoesNotInventRankPoint" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.079"/>
+  <testcase name="missingPlanDisablesGenerationRatherThanSimulatingSuccess" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.164"/>
+  <testcase name="loginRequiresCredentialsAndCanSwitchToRegister" classname="cn.liaoning.gaokao.android.ComposeFlowTest" time="0.318"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,29 @@
+.favorite-control {display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.fav-toggle,.fav-link,.fav-icon,.fav-search-open {cursor:pointer;font:inherit;color:#244e40;display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.fav-toggle,.fav-icon {min-height:36px;border:1px solid #c7d2c7;border-radius:10px;background:#fffefa;padding:6px 9px;font-size:13px}
+.fav-toggle[aria-pressed=true]{background:#dfece2;border-color:#96b49f}
+.fav-toggle:disabled {opacity:.6;cursor:default}
+.fav-link,.fav-search-open {border:0;background:transparent;padding:7px 5px;font-size:13px}
+.favorite-control [role=alert],.favorites-page [role=alert]{color:#993f30}
+.favorites-page {color:#203c31}
+.favorites-page .page-head h1 {letter-spacing:-.04em}
+.favorites-page h2 {font-size:22px;margin:0}
+.favorite-searches,.favorite-list {border-top:1px solid #cfdbd0;padding:20px 0}
+.favorite-searches ul {display:flex;list-style:none;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
+.favorite-searches li {display:flex;align-items:center;max-width:100%;gap:8px;border:1px solid #cfdbd0;background:#fffefa;border-radius:12px;padding:4px 8px}
+.favorite-searches li b,.favorite-searches li small {display:block;text-align:left;overflow-wrap:anywhere}
+.favorite-searches .fav-icon {border:0}
+.favorite-list>header,.fav-row {display:flex;align-items:center;justify-content:space-between;gap:16px}
+.favorite-list>header {min-height:44px;margin-bottom:8px}
+.favorite-list h2 small,.fav-row small,.favorite-searches p,.fav-empty p,.fav-search-open small {font-size:13px;color:#50675b}
+.fav-row {border-top:1px solid #d6dfd5;padding:18px 2px}
+.fav-row h3,.fav-row p {margin:4px 0;overflow-wrap:anywhere}
+.fav-note {white-space:pre-wrap;font-size:14px}
+.fav-actions {display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.fav-actions .button {padding:8px 12px}
+.fav-empty {padding:30px 14px;text-align:center}
+.site-account .site-favorites {white-space:nowrap;}
+@media(max-width:640px){.site-account:has(.site-favorites) .site-username{display:none;}}
+.favorites-page textarea,.fav-conflict {width:100%;box-sizing:border-box}
+.fav-conflict {background:#f0f2eb;padding:12px}
+@media(max-width:750px){.fav-row {align-items:start;flex-direction:column;gap:10px}.fav-actions .button {min-height:36px}}

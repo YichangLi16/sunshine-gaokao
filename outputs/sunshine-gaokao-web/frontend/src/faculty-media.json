@@ -1,0 +1,10 @@
+{
+ "大连理工大学": {
+  "name": "计算机科学与技术学院",
+  "page": "https://cs.dlut.edu.cn/",
+  "source": "https://cs.dlut.edu.cn/static/picture/logo.png",
+  "src": "/campus/dlut-cs.png",
+  "programs": ["计算机科学与技术"],
+  "retrieved": "2026-11-04"
+ }
+}
